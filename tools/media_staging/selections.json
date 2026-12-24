@@ -1,0 +1,37 @@
+[
+  {
+    "category": "Category:Ciudad de Vascos",
+    "title": "File:Ciudad de Vascos from the external wall.jpg",
+    "dest": "vascos/vascos_muralla.webp"
+  },
+  {
+    "category": "Category:Ciudad de Vascos",
+    "title": "File:From the alcazaba.jpg",
+    "dest": "vascos/vascos_alcazaba.webp"
+  },
+  {
+    "category": "Category:Ciudad de Vascos",
+    "title": "File:Vascos (2003) 01.jpg",
+    "dest": "vascos/vascos_puerta.webp"
+  },
+  {
+    "category": "Category:Dolmen de Azután",
+    "title": "File:Dolmen de Azután (51508534420).jpg",
+    "dest": "dolmen/dolmen_vista.webp"
+  },
+  {
+    "category": "Category:Dolmen de Azután",
+    "title": "File:Dolmen de Azután 04.jpg",
+    "dest": "dolmen/dolmen_camara.webp"
+  },
+  {
+    "category": "Category:Azután",
+    "title": "File:Azután (2024) 02.jpg",
+    "dest": "pueblo_azutan/azutan_iglesia.webp"
+  },
+  {
+    "category": "Category:Azután",
+    "title": "File:Ayuntamiento de Azután 01.jpg",
+    "dest": "pueblo_azutan/azutan_pueblo.webp"
+  }
+]

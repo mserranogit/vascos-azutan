@@ -1,0 +1,46 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route-walk-vascos",
+        "name": "Itinerario orientativo interior de Ciudad de Vascos",
+        "mode": "walk",
+        "distanceKm": 1.6,
+        "durationHint": "60–90 min a pie con audioguía",
+        "surfaceWarning": "Trazado orientativo. Dentro de la finca Las Cucañas sigue siempre los caminos marcados y no subas a los muros.",
+        "isSchematic": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.0862,
+            39.7544
+          ],
+          [
+            -5.0868,
+            39.7556
+          ],
+          [
+            -5.0872,
+            39.7565
+          ],
+          [
+            -5.0882,
+            39.7574
+          ],
+          [
+            -5.0887,
+            39.7567
+          ],
+          [
+            -5.0894,
+            39.7563
+          ]
+        ]
+      }
+    }
+  ]
+}

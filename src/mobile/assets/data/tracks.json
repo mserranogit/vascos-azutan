@@ -1,0 +1,328 @@
+[
+  {
+    "id": "v01",
+    "siteId": "vascos",
+    "order": 1,
+    "title": "El enigma de Vascos: ¿Basak o Nafza?",
+    "durationSeconds": 144,
+    "assetPath": "assets/audio/v01.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_recreacion_medina.webp",
+    "coverIsRecreation": true,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "El misterio de su nombre perdido y las tres hipótesis arqueológicas sobre su fundación.",
+    "transcript": "Estás frente a uno de los enclaves arqueológicos más fascinantes y silenciosos de la península ibérica: la Ciudad de Vascos, en el extremo occidental de la provincia de Toledo. Lo primero que sorprende a cualquier amante de la arqueología es un hecho casi increíble: no conservamos ni una sola crónica medieval que nombre directamente a una ciudad llamada «Vascos».\n\n¿Cómo es posible que una medina amurallada de ocho hectáreas, capaz de albergar hasta tres mil habitantes, desapareciera de la memoria escrita? Parte de la respuesta la ofrece un texto del siglo doce escrito por el autor andalusí Ibn Galib. Al describir Talavera de la Reina, situada a unos treinta y cinco kilómetros de aquí, señala que tenía tres distritos rurales. Uno de ellos se llamaba Basak.\n\nPor pura semejanza fonética, los investigadores sospechan que Basak derivó con los siglos en la palabra castellana «Vascos». En ese distrito existía una población llamada Nafza, habitada por miembros de la tribu bereber del mismo nombre. La hipótesis más aceptada es que, cuando la ciudad quedó despoblada y cayó en el olvido, se perdió su nombre urbano original, Nafza, y las ruinas terminaron heredando el nombre del territorio que las rodeaba: Basak, Vascos.\n\nAhora bien, ¿por qué alguien decidió levantar una ciudad entera en este paraje escarpado de granito, encajonado junto al río Huso y lejos de las grandes llanuras agrícolas? La arqueología baraja tres hipótesis que probablemente se complementaron entre sí.\n\nLa primera es militar y estratégica: su posición natural elevada permitía vigilar pasos naturales y vados próximos del río Tajo frente a las incursiones de los reinos cristianos del norte. La segunda es política: esta comarca estaba ampliamente poblada por bereberes nafza que se rebelaron contra la autoridad de Córdoba; el poder central omeya pudo fundar o consolidar aquí un núcleo fortificado para agrupar, apaciguar y controlar fiscalmente a esa población. Y la tercera es económica: los indicios de actividad metalúrgica y su ubicación intermedia entre Córdoba y Toledo apuntan a un interés por los recursos y las rutas del territorio.\n\nMientras caminas hoy entre sus piedras de granito, conviene tener en cuenta esa mezcla de certeza y misterio: Vascos nos habla sobre todo a través de su arquitectura excavada, sin el filtro de los cronistas.",
+    "sourceRefs": [
+      "Izquierdo Benito (ATM, 2005)",
+      "Discover Islamic Art",
+      "Viajes por Castilla-La Mancha",
+      "Wikipedia EN"
+    ]
+  },
+  {
+    "id": "v02",
+    "siteId": "vascos",
+    "order": 2,
+    "title": "La Marca Media y Abderramán III",
+    "durationSeconds": 126,
+    "assetPath": "assets/audio/v02.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_muralla.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "El papel fronterizo de Vascos entre el califato de Córdoba y la Taifa de Toledo.",
+    "transcript": "Para entender por qué existe una ciudad fortificada en medio de estos montes de La Jara, debemos situarnos en la Marca Media de al-Ándalus. En la geografía política islámica, las marcas eran las grandes franjas fronterizas frente a los reinos cristianos. La Marca Media vertebraba el valle del Tajo y tenía su corazón en Toledo, en una posición intermedia respecto a la capital califal de Córdoba.\n\nLas fuentes históricas y arqueológicas coinciden en un horizonte general de ocupación entre los siglos nueve y doce, aunque el gran salto urbano se produjo en pleno siglo diez, bajo el Califato omeya.\n\nPudo existir un primer punto defensivo en época emiral, durante el siglo nueve. Sin embargo, los datos apuntan a que la fundación o consolidación de Vascos como verdadera medina tuvo lugar hacia los años novecientos treinta a novecientos cincuenta. Es una fecha muy sugerente: en el año novecientos treinta y dos, el primer califa omeya de Córdoba, Abderramán tercero, envió tropas a esta zona para sofocar una rebelión de los bereberes nafza. Es muy probable que ese esfuerzo militar y administrativo cristalizara en la ciudad que hoy ves ante ti.\n\nUn siglo después, cuando el califato de Córdoba se fragmentó en reinos de taifas, el tablero geopolítico volvió a cambiar. Vascos quedó encajada en el extremo occidental de la Taifa de Toledo, gobernada por la dinastía de los banu Di l-Nun, que mantenía frecuentes tensiones con la vecina Taifa de Badajoz.\n\nLejos de decaer, esa condición de frontera doble —frente a los cristianos del norte y frente a Badajoz al oeste— parece haber impulsado la ciudad. En época taifa se observa un refuerzo notable de la guarnición militar y un crecimiento demográfico general. Fue probablemente entonces cuando se habilitó una segunda mezquita aprovechando una antigua barbacana de la alcazaba.\n\nAsí pues, imagina Vascos no como una aldea aislada, sino como un engranaje fronterizo vivo: un centro de vigilancia, control de impuestos y comercio que conectaba las sierras occidentales de Toledo con el eje de poder de Toledo y Córdoba.",
+    "sourceRefs": [
+      "FUNCI",
+      "Wikipedia EN",
+      "Izquierdo Benito (ATM, 2005)",
+      "Viajes CLM"
+    ]
+  },
+  {
+    "id": "v03",
+    "siteId": "vascos",
+    "order": 3,
+    "title": "Murallas, puertas y portillos",
+    "durationSeconds": 128,
+    "assetPath": "assets/audio/v03.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_puerta.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Recorrido por los 8 hectáreas fortificadas, la Puerta Sur con barbacana, la Puerta Oeste y los 7 portillos.",
+    "transcript": "El elemento que mejor define la silueta de Ciudad de Vascos y el que impresiona desde el primer vistazo es su potente sistema defensivo. La muralla dibuja un trazado ligeramente ovalado que se adapta con inteligencia a la topografía del terreno, abrazando unas ocho hectáreas intramuros. Algunos portales turísticos citan hasta tres kilómetros de restos defensivos en el entorno del conjunto.\n\nEstá levantada con grandes mampuestos de granito en la base y alzado de mampostería trabada con cal. Por el exterior se reforzaba con torreones de planta cuadrada distribuidos a intervalos irregulares; en los sectores oeste y sur se identifican vestigios de once de ellos. Una de las torres mejor conservadas, cinco metros al norte del llamado portillo cinco, ronda todavía los cuatro metros de altura.\n\nPara entrar y salir de la ciudad existían dos puertas principales —la Oeste y la Sur— y siete portillos secundarios.\n\nLa Puerta Oeste miraba hacia el arrabal, el arroyo de la Mora y los baños públicos. Tras atravesarla se asciende por una calle estrecha, de apenas dos metros de ancho, que salva un desnivel de tres metros y ochenta centímetros y conserva en el centro un canal tallado en la roca para evacuar aguas pluviales y residuales.\n\nLa Puerta Sur se sitúa en el sector más llano y es la mejor conservada. Su vano mide poco más de dos metros de anchura por casi dos de altura, flanqueado por dos torres cuadrangulares, con suelo empedrado de grandes lajas de granito, gorroneras para encajar la puerta y posibles dovelas de arco de herradura. Al exterior, los excavadores descubrieron entre dos mil siete y dos mil diez una barbacana o antemural que obligaba a los atacantes a realizar un doble quiebro antes de acceder.\n\nLos portillos, cinco de ellos completos, eran pasos estrechos protegidos por una torre maciza y cubiertos con grandes dinteles monolíticos de granito. El portillo cinco, por ejemplo, sirvió también de aliviadero de aguas y de salida para arrojar desperdicios —formando un gran basurero exterior— antes de ser finalmente tapiado.",
+    "sourceRefs": [
+      "Ficha Cultura CLM (PDF)",
+      "Discover Islamic Art",
+      "FUNCI"
+    ]
+  },
+  {
+    "id": "v04",
+    "siteId": "vascos",
+    "order": 4,
+    "title": "La Alcazaba: poder militar y mezquita",
+    "durationSeconds": 125,
+    "assetPath": "assets/audio/v04.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_alcazaba.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "El recinto fortificado del noroeste sobre el río Huso, sus 12 torres y la mezquita del Área B.",
+    "transcript": "En el mundo islámico medieval, un poblado fortificado, por grande que fuera, no adquiría la categoría política y administrativa de medina —es decir, de ciudad— si no contaba con una alcazaba o qasaba. Mientras la medina era el espacio civil donde vivían artesanos, comerciantes y familias, la alcazaba era la sede militar y de gobierno.\n\nDesde aquí ejercía su autoridad el gobernador nombrado por el poder central, apoyado por una guarnición permanente. Su función no era solo defender las murallas: debía vigilar que se respetara el orden político, evitar sublevaciones y garantizar el cobro puntual de los impuestos tanto en la ciudad como en las aldeas de su distrito.\n\nLa alcazaba de Vascos se alza sobre un cerro granítico en el extremo noroeste. Aunque el relieve irregular de Vascos hace que zonas del sur queden incluso más altas, este emplazamiento tenía una ventaja formidable: su flanco norte cae a pico sobre un profundo barranco hacia el río Huso, haciéndolo prácticamente inaccesible.\n\nLas excavaciones completas y consolidaciones realizadas entre mil novecientos noventa y cinco y dos mil uno permitieron distinguir cinco áreas diacrónicas, denominadas de la A a la E. El núcleo fortificado principal, el Área A, estaba defendido por doce torres cuadrangulares, con acceso sur entre dos torres macizas y un portillo al norte. En sus inmediaciones se han identificado canteras de granito de las que probablemente se extrajo la piedra para alzar sus muros.\n\nEl Área B guarda una transformación muy reveladora: nació como una barbacana defensiva al sur de la fortaleza, pero con el tiempo —posiblemente en el siglo once, durante la taifa de Toledo— fue readaptada para albergar una mezquita. Las áreas C y D funcionaban como barbacanas y accesos fortificados hacia ese espacio, y el Área E conformaba un pequeño barrio anejo de ampliación al oeste.\n\nAsí que, si hoy subes hasta este cerro sobre el barranco, estás pisando el verdadero centro de mando desde el que se gobernaba todo el distrito de Vascos.",
+    "sourceRefs": [
+      "Ficha Cultura CLM (PDF)",
+      "FUNCI",
+      "Discover Islamic Art"
+    ]
+  },
+  {
+    "id": "v05",
+    "siteId": "vascos",
+    "order": 5,
+    "title": "La Vaguada: zoco, mezquita y oficio",
+    "durationSeconds": 119,
+    "assetPath": "assets/audio/v05.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_recreacion_medina.webp",
+    "coverIsRecreation": true,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "La mayor zona excavada: posible zoco comercial, hornos y el pequeño oratorio de barrio.",
+    "transcript": "Al pie de la alcazaba se extiende una depresión natural conocida en arqueología como el Área de la Vaguada. Con cerca de cuatro mil doscientos metros cuadrados excavados, es la zona más amplia sacada a la luz en todo el yacimiento y el lugar perfecto para imaginar el bullicio cotidiano de la antigua ciudad.\n\nAquí confluían las dos principales arterias que llegaban desde la Puerta Sur y la Puerta Oeste. En ese punto de encuentro se abría un amplio espacio despejado que los investigadores interpretan como un posible zoco comercial. Alrededor se distribuían calles, talleres, viviendas y dependencias de servicio. En el lado sur de este sector se excavó un gran recinto con patio y cinco habitaciones que pudo funcionar tanto como almacén o puesto de venta de cereal como de espacio industrial, pues conservaba dos hornos.\n\nJusto a su lado se descubrió uno de los edificios más emocionantes de Vascos: una pequeña mezquita u oratorio de barrio. Aunque modesta en tamaño, nos permite leer con total claridad la arquitectura religiosa andalusí. Tiene planta casi cuadrada dividida en dos espacios: un recinto previo al norte y la sala de oración rectangular al sur, que mide seis metros y cuarenta centímetros por dos metros y ochenta.\n\nFíjate en la orientación de su muro principal, la qibla, mirando hacia el sudeste: en él se abre el pequeño nicho del mihrab, enmarcado por dos bloques de granito y con planta exterior semicircular. No estamos ante una gran mezquita aljama monumental como la de Córdoba o Toledo, sino ante un oratorio íntimo de vecindario, a la escala real de los artesanos, soldados y mercaderes que habitaban esta vaguada hace mil años.\n\nEn las fuentes se mencionan también alcaicerías y tiendas dispersas por la ciudad. Cuando caminas por estos ejes empedrados, cuesta poco imaginar los sacos de grano, las telas, el olor del pan recién cocido en los hornos y el murmullo constante en torno a esta plaza central.",
+    "sourceRefs": [
+      "Ficha Cultura CLM (PDF)",
+      "FUNCI"
+    ]
+  },
+  {
+    "id": "v06",
+    "siteId": "vascos",
+    "order": 6,
+    "title": "Dentro de las casas andalusíes",
+    "durationSeconds": 123,
+    "assetPath": "assets/audio/v06.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_muralla.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Arquitectura doméstica, la gran casa de 540 m², pinturas con almagra, cerámica y juegos de mesa.",
+    "transcript": "Traspasemos ahora la frontera entre la calle pública y el espacio privado. Las excavaciones en distintos barrios —la Puerta Oeste, la Puerta Sur, el Área del Portillo cinco, el Área Centro y la Vaguada— han revelado con enorme nitidez cómo era una casa andalusí en la frontera toledana.\n\nLa arquitectura doméstica seguía una regla cultural esencial: proteger la intimidad familiar. Por eso las viviendas solían tener una única entrada desde la calle que daba paso a un pequeño zaguán, impidiendo que un transeúnte viera directamente el interior. El corazón de la casa era un patio central abierto al cielo, alrededor del cual se organizaban las estancias; en la Vaguada se documentó incluso un gran complejo donde tres viviendas compartían un patio común.\n\nConstructivamente eran casas sólidas y muy adaptadas a los recursos del lugar: zócalos de mampostería de granito que a veces superaban el metro y medio de altura, alzados de tapial o adobe, y techumbres de madera cubiertas con teja curva. Tampoco faltaban infraestructuras de higiene avanzadas para la época, como atarjeas de desagüe y letrinas.\n\nEn el Área Centro, excavada entre mil novecientos setenta y nueve y mil novecientos ochenta, destaca una vivienda extraordinaria de quinientos cuarenta metros cuadrados con seis dependencias —una de ellas con horno tallado en la roca—. Siglos después del abandono de Vascos, su amplio patio fue reaprovechado como una era circular empedrada para trillar cereal.\n\nEn el barrio de la Puerta Sur se halló otro detalle delicioso: muros encalados y un suelo de cal pintado con almagra, ese característico óxido de hierro de tono rojizo. Y gracias a los objetos recuperados sabemos qué había dentro de estas casas: veintiún tipos distintos de cerámica de cocina y mesa, piezas de telar, mangos de huso de hueso, pulseras, alfileres, candados, herramientas agrícolas… y hasta tiempo para el ocio: han aparecido fichas y piedrecillas de juegos como el mancala, el alquerque —antepasado del tres en raya— y dados.",
+    "sourceRefs": [
+      "Ficha Cultura CLM (PDF)",
+      "Mi Viaje",
+      "Turismo Provincia Toledo"
+    ]
+  },
+  {
+    "id": "v07",
+    "siteId": "vascos",
+    "order": 7,
+    "title": "El arrabal: baños del arroyo de la Mora y tenerías",
+    "durationSeconds": 116,
+    "assetPath": "assets/audio/v07.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_recreacion_hammam.webp",
+    "coverIsRecreation": true,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Las estancias del hammam andalusí y las instalaciones para curtir pieles extramuros.",
+    "transcript": "Si salimos por la Puerta Oeste y bajamos hacia el pequeño valle del arroyo de la Mora —también llamado arroyo de los Baños— entramos en el arrabal o rabad de Ciudad de Vascos. En las ciudades islámicas, las actividades industriales más molestas por humos, ruidos o malos olores solían colocarse extramuros, junto a un curso de agua constante.\n\nAquí se excavaron en mil novecientos ochenta y ocho las tenerías, dedicadas al curtido de pieles. Se componen de cuatro espacios muy funcionales: un zaguán de entrada, una estancia con un pilón donde se sumergían las pieles, un patio central y una sala rectangular con dos pequeños pozos tallados directamente en la roca.\n\nPero la verdadera joya de este arrabal son los baños públicos, el hammam, tan célebres en la comarca que ya se citaban en el siglo dieciséis en las Relaciones de Felipe segundo. Su conservación es extraordinaria porque permite seguir, habitación por habitación, todo el ritual clásico del baño andalusí.\n\nEl recorrido comenzaba en un patio o zaguán de acceso y el vestuario y sala de descanso —el bayt al-maslaj—, equipado con bancos escalonados y lajas de pizarra. Desde ahí se accedía a una pequeña sala anexa y después a la sala fría —bayt al-barid—, que conserva un pilón tallado en la roca y un canalillo de tejas.\n\nEl corazón del edificio eran la sala templada —bayt al-wastani—, cuya bóveda de medio cañón se hundió, pero que aún guarda sorprendentes grafitis en su revoco de cal, y la sala caliente —bayt al-sajun—, que conserva parte de su bóveda de cañón, el sistema de hipocausto bajo el suelo para hacer circular el aire caliente y las toberas para la salida de humos. Al exterior, junto a la cabecera, se situaba la leñera con el horno que alimentaba todo el conjunto.\n\nEl hammam no era un lujo aislado: cumplía funciones de higiene, salud, purificación religiosa y encuentro social al alcance de los vecinos de la medina.",
+    "sourceRefs": [
+      "Ficha Cultura CLM (PDF)",
+      "FUNCI",
+      "Discover Islamic Art"
+    ]
+  },
+  {
+    "id": "v08",
+    "siteId": "vascos",
+    "order": 8,
+    "title": "Agua, metalurgia y el mundo funerario",
+    "durationSeconds": 123,
+    "assetPath": "assets/audio/v08.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_alcazaba.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Sistema hidráulico, fundición de metales y las dos necrópolis extramuros con cipos de granito.",
+    "transcript": "En una tierra calurosa y seca en verano como La Jara, una ciudad de hasta tres mil personas no podía sobrevivir sin ingeniería hidráulica ni oficios especializados. En Vascos se encauzaban los manantiales de las sierras vecinas a través de arroyos para abastecer un embalse y un amplio abrevadero próximo al poblado, además de suministrar agua a los baños públicos. Dentro de las murallas, las atarjeas domésticas, el canal excavado en la calle de la Puerta Oeste y el aliviadero del portillo cinco formaban una eficaz red de saneamiento.\n\nJunto al agua, el fuego y el metal. Las fuentes destacan la huella de la metalurgia y de un posible taller dedicado a la fundición de metales, incluidos metales preciosos, hipótesis reforzada por el hallazgo de un molde para fundir amuletos. A ello se suman hornos industriales en la Vaguada y el Área Centro, además de mazos de cantero y minero exhibidos en el Centro de Interpretación de Navalmoralejo.\n\nSi nos alejamos ahora hacia las afueras junto a los caminos de acceso, entramos en el espacio reservado a los muertos: dos grandes necrópolis o maqabir extramuros. El Cementerio Oeste se sitúa junto al arrabal, y el Cementerio Sur se extiende de forma dispersa hasta abarcar cerca de siete hectáreas. Los lugareños conocen este paraje como el «campo de los cirios grandes».\n\nLas tumbas siguen con rigor el rito islámico: son fosas estrechas excavadas en la roca, de unos cincuenta centímetros de ancho por sesenta de profundidad, orientadas de oeste a este. El cuerpo se depositaba de costado, sobre el hombro derecho, mirando hacia el sur o sudeste, en dirección a La Meca, y sin ningún ajuar funerario. Por la acidez del suelo granítico apenas se han conservado huesos.\n\nEn superficie se distinguen dos tipos de señalización: unas tumbas delimitadas con rectángulos de piedra y pequeños cipos verticales de granito en las cuatro esquinas, y otras —las más numerosas— sin cerco, a veces cubiertas con tejas transversales y siempre sin inscripciones.",
+    "sourceRefs": [
+      "Ficha Cultura CLM (PDF)",
+      "Turismo Provincia Toledo",
+      "Mi Viaje"
+    ]
+  },
+  {
+    "id": "v09",
+    "siteId": "vascos",
+    "order": 9,
+    "title": "1085, el abandono y las excavaciones modernas",
+    "durationSeconds": 125,
+    "assetPath": "assets/audio/v09.mp3",
+    "coverImagePath": "assets/images/vascos/vascos_puerta.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "La toma de Toledo, Sagrajas (1086) y las campañas arqueológicas de 1975 a 2016.",
+    "transcript": "Toda ciudad fronteriza vive pendiente de un equilibrio frágil, y el final de Vascos llegó de golpe a finales del siglo once. En el año mil ochenta y cinco, el rey castellano Alfonso sexto conquistó Toledo. Poco después, las tropas cristianas ocuparon también Vascos: una prueba arqueológica directa son las monedas de Alfonso sexto acuñadas en las cecas de León y Toledo que se han encontrado en el yacimiento.\n\nSin embargo, el dominio castellano aquí fue efímero. Las taifas de Sevilla y Badajoz pidieron ayuda a los almorávides del norte de África, que derrotaron al ejército castellano en la batalla de Sagrajas en mil ochenta y seis. De pronto, todo el valle del Tajo occidental, Talavera y la comarca de La Jara volvieron a convertirse en tierra de nadie, insegura y despoblada. Los habitantes de Vascos abandonaron sus casas y la ciudad nunca volvió a habitarse.\n\nParadójicamente, ese olvido fue su salvación. Al quedar alejada de grandes ciudades modernas, sufrió mucho menos expolio que otros yacimientos andalusíes. En el siglo veinte llegó su reconocimiento legal: fue declarada Monumento Histórico-Artístico el cuatro de junio de mil novecientos treinta y uno —aunque algún portal internacional cita el año siguiente— y hoy cuenta con la máxima protección como Bien de Interés Cultural.\n\nLas excavaciones sistemáticas empezaron en mil novecientos setenta y cinco, impulsadas por la Universidad de Castilla-La Mancha y dirigidas históricamente por Ricardo Izquierdo Benito. Desde la Puerta Oeste y el Área Centro, pasando por las tenerías, la alcazaba y la Puerta Sur, cada década ha añadido una pieza al puzle. Entre dos mil catorce y dos mil dieciséis, equipos junto a Miguel Ángel Bru Castro y Jorge de Juan Ares incorporaron cartografía digital, fotogrametría y muestreos para carbono catorce y termoluminiscencia.\n\nHoy, al mirar estos muros silenciosos en medio de la finca Las Cucañas, estamos observando la huella casi intacta de una ciudad congelada en el tiempo hace más de novecientos años.",
+    "sourceRefs": [
+      "Ficha Cultura CLM (PDF)",
+      "Discover Islamic Art",
+      "Viajes CLM",
+      "Diputación de Toledo"
+    ]
+  },
+  {
+    "id": "a01",
+    "siteId": "dolmen-azutan",
+    "order": 1,
+    "title": "Un gigante de piedra junto al Tajo",
+    "durationSeconds": 108,
+    "assetPath": "assets/audio/a01.mp3",
+    "coverImagePath": "assets/images/dolmen/dolmen_vista.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Por qué el Dolmen de Azután cambió nuestra visión del megalitismo en la Meseta Sur.",
+    "transcript": "Retrocedemos ahora casi siete mil años en el tiempo, muchísimo antes de murallas islámicas y reinos medievales. Estás en el término de Azután, muy cerca del río Tajo, ante el monumento megalítico más antiguo documentado en toda Castilla-La Mancha.\n\nDurante décadas, muchos manuales de Prehistoria daban por hecho que los grandes dólmenes eran cosa casi exclusiva del norte atlántico, Extremadura o Andalucía occidental, y que la Meseta Sur había sido una periferia tardía. El Dolmen de Azután obligó a reescribir esa historia.\n\nFue la primera evidencia megalítica del interior peninsular que ofreció dataciones absolutas de radiocarbono —carbono catorce—, demostrando que aquí, en el corazón de la cuenca del Tajo, ya existían comunidades organizadas en el quinto milenio antes de Cristo capaces de mover gigantescos bloques de granito para honrar a sus ancestros.\n\nTampoco el lugar fue elegido al azar. El monumento se alza en un entorno de dehesa junto al río Tajo y muy próximo a los arroyos de Linares y la Anguilucha, con afloramientos de agua subterránea en las inmediaciones. Pero además estaba conectado con un corredor natural clave: el antiguo vado de Azután, por donde siglos más tarde discurriría la Cañada Real Leonesa Oriental, uniendo Extremadura con los pastos estivales de la Sierra de Gredos.\n\nEsto sugiere una economía mixta agrícola y ganadera, posiblemente ligada a una trashumancia local, y también a un recurso que pronto cobraría enorme valor: los minerales de cobre —malaquita y azurita— presentes en la comarca.\n\nAsí pues, no veas el Dolmen de Azután como un montón aislado de piedras antiguas: era el ancla simbólica y territorial de toda una comunidad neolítica que empezaba a transformar y habitar de forma permanente el paisaje del Tajo.",
+    "sourceRefs": [
+      "Real Academia de Toledo (PDF)",
+      "Portal de Cultura CLM",
+      "Don Porqué",
+      "Alcalibe"
+    ]
+  },
+  {
+    "id": "a02",
+    "siteId": "dolmen-azutan",
+    "order": 2,
+    "title": "Arquitectura megalítica piedra a piedra",
+    "durationSeconds": 117,
+    "assetPath": "assets/audio/a02.mp3",
+    "coverImagePath": "assets/images/dolmen/dolmen_recreacion_construccion.webp",
+    "coverIsRecreation": true,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Cámara circular, doble anillo de ortostatos, corredor hacia el este y túmulo de 18 metros.",
+    "transcript": "Acerquémonos a observar el Dolmen de Azután como lo haría un arquitecto o un arqueólogo de campo, piedra a piedra. Se trata de un dolmen de cámara circular y corredor largo, una tipología imponente dentro del megalitismo del interior peninsular.\n\nEl corazón del monumento es su cámara funeraria circular, que mide entre cuatro y cinco metros de diámetro —la mayoría de las publicaciones científicas precisan cinco metros—. En su lado izquierdo se reconocen restos de una cámara secundaria, lo que ha llevado a plantear si pudo existir otra simétrica en el lado derecho.\n\nLas paredes de esa cámara estaban formadas por un doble anillo de ortostatos: enormes losas verticales de granito local. Los bloques más altos, especialmente en el acceso, superan los dos metros de altura —y algunas descripciones divulgativas destacan piezas que rebasan los dos metros y medio—. En origen, todo el espacio estaba cubierto mediante sistema adintelado, aunque parte de la bibliografía sugiere que la amplia cámara circular pudo cerrarse con una techumbre de madera.\n\nHacia el exterior partía un corredor largo flanqueado igualmente por ortostatos de granito, rematado por un pequeño atrio y una rampa de acceso. Y fíjate en su orientación: el corredor mira hacia el este, hacia la salida del sol. No es una casualidad estética; alinear la tumba con el amanecer conectaba el ciclo de la muerte con el renacer diario de la luz y las estaciones agrícolas.\n\nPara sostener y arropar esta arquitectura, la comunidad apiló toneladas de piedras de cuarcita, pizarra y tierra hasta levantar un gran túmulo circular. La mayor parte de las fichas patrimoniales cifran su diámetro en unos dieciocho metros —mientras una enciclopedia extranjera recoge una medida mínima superior a doce metros—. Levantar y sellar semejante masa exigió planificación, esfuerzo colectivo y un profundo sentido de pertenencia.",
+    "sourceRefs": [
+      "Real Academia de Toledo (PDF)",
+      "Alcalibe",
+      "Wikipedia DE",
+      "Don Porqué",
+      "Guía Repsol"
+    ]
+  },
+  {
+    "id": "a03",
+    "siteId": "dolmen-azutan",
+    "order": 3,
+    "title": "Aldea bajo el túmulo y ritos funerarios",
+    "durationSeconds": 105,
+    "assetPath": "assets/audio/a03.mp3",
+    "coverImagePath": "assets/images/dolmen/dolmen_camara.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "El hábitat agrícola del VI milenio a. C., los enterramientos colectivos y el ocre rojo ritual.",
+    "transcript": "Una de las grandes sorpresas arqueológicas del Dolmen de Azután no estaba dentro de la cámara de piedra, sino debajo de ella. Al excavar bajo el túmulo, los investigadores descubrieron un nivel de habitación anterior a la propia tumba, encuadrado en el sexto milenio antes de Cristo.\n\nAllí aparecieron vestigios de posibles cabañas construidas con materiales perecederos, ya arrasadas por el tiempo, pertenecientes a comunidades del Neolítico Medio y Final que practicaban la ganadería y cultivaban trigo. Que el dolmen se levantara justo encima de una antigua área habitada revela una extraordinaria continuidad del lugar: el espacio de los vivos terminó transformándose en la morada eterna de los muertos.\n\nUna vez erigido el monumento, funcionó como sepultura colectiva durante más de mil años. En el interior de la cámara se conservaron restos paleoantropológicos de al menos seis individuos de distintas edades, mezclados con restos óseos animales. El hecho de que coexistieran edades diversas sugiere que no era el panteón exclusivo de un jefe guerrero o de una élite aislada, sino el archivo funerario compartido por una comunidad.\n\nJunto a los cuerpos aparecieron los ajuares que acompañaban a los difuntos: abundantes recipientes cerámicos —que en la fase calcolítica incluyen la prestigiosa cerámica campaniforme marítima—, herramientas de piedra tallada y pulimentada, industria ósea, cuentas de collar y un elemento cargado de simbolismo: ocre rojo.\n\nEsparcir ese pigmento mineral rojizo sobre los enterramientos no era un gesto práctico, sino profundamente ritual. Junto al resto de las ofrendas, nos habla de ceremonias funerarias complejas, memoria compartida y creencias sobre el más allá hace miles de años.",
+    "sourceRefs": [
+      "Portal de Cultura CLM",
+      "Alcalibe",
+      "Don Porqué"
+    ]
+  },
+  {
+    "id": "a04",
+    "siteId": "dolmen-azutan",
+    "order": 4,
+    "title": "Arte megalítico: grabados, pintura y menhir",
+    "durationSeconds": 103,
+    "assetPath": "assets/audio/a04.mp3",
+    "coverImagePath": "assets/images/dolmen/dolmen_camara.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Zigzags, cazoletas, antropomorfos, pintura y escultura exenta en los ortostatos de granito.",
+    "transcript": "El Dolmen de Azután no fue solo una gran arquitectura funeraria: fue un auténtico santuario decorado. Sus constructores y quienes lo siguieron usando durante siglos dejaron un repertorio artístico fascinante sobre los grandes ortostatos de granito de la cámara.\n\nLo más visible para el ojo entrenado son los grabados de carácter esquemático. Por un lado aparecen incisiones finas que trazan bandas onduladas y motivos en zigzag; por otro, grabados más anchos de temática geométrica y figuras antropomorfas. También se documentan cazoletas —pequeñas oquedades circulares excavadas en la roca— e incluso zonas trabajadas en bajorrelieve.\n\nPero la sorpresa no termina en la piedra desnuda: los análisis arqueológicos registraron restos de pinturas sobre los ortostatos de la cámara, lo que nos obliga a imaginar este recinto en la Prehistoria mucho más vibrante y colorido de lo que hoy apreciamos a simple vista. Además, en el espacio interno se documentaron figuras exentas de carácter escultórico, de tipo menhir.\n\nCuando comparamos estos motivos con el resto de la península ibérica, aparece una red cultural asombrosa. Los grabados de Azután dialogan directamente con los del cercano dolmen de La Estrella, con el arte rupestre esquemático al aire libre de toda la comarca de La Jara —como El Martinete o La Zarzuela— y con corrientes iconográficas que llegaban desde Portugal y el sureste peninsular, desde Almería, siguiendo el corredor del Tajo.\n\nTen muy presente que estos grabados están al aire libre y carecen de cubrición protectora, por lo que son sumamente frágiles. Obsérvalos con calma y con la luz rasante si tienes suerte, pero siempre sin tocar la piedra.",
+    "sourceRefs": [
+      "Portal de Cultura CLM",
+      "Real Academia de Toledo",
+      "Alcalibe"
+    ]
+  },
+  {
+    "id": "a05",
+    "siteId": "dolmen-azutan",
+    "order": 5,
+    "title": "Dataciones, Guerra Civil y la red de La Jara",
+    "durationSeconds": 120,
+    "assetPath": "assets/audio/a05.mp3",
+    "coverImagePath": "assets/images/dolmen/dolmen_vista.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-AlvaroNeural",
+    "summary": "Radiocarbono, campaniforme, excavaciones 1980–2001, estado de conservación y dólmenes vecinos.",
+    "transcript": "Hablemos con rigor de las fechas, de la historia reciente y del delicado presente de este monumento. En cuanto a las dataciones, la monografía de referencia sitúa la construcción del dolmen a partir del quinto milenio antes de Cristo calibrado, con un uso continuado hasta el tercer milenio antes de Cristo. Otros artículos de la comarca resumen las fechas absolutas del monumento en el cuarto milenio, coincidiendo con el Neolítico Final y el Calcolítico campaniforme.\n\nConviene hacer una nota de honestidad documental: aunque las fuentes confirman que el dolmen posee fechas de radiocarbono, en nuestro archivo no figuran los códigos exactos de laboratorio ni las muestras individuales de Azután. Lo que sí queda fuera de duda es su extraordinaria longevidad: más de un milenio de uso colectivo.\n\nEl redescubrimiento moderno comenzó a mediados del siglo veinte con las noticias publicadas por Jiménez en los años cincuenta. Pero el gran salto llegó con las excavaciones parciales realizadas entre mil novecientos ochenta y dos mil uno por Primitiva Bueno Ramírez, Rodrigo de Balbín Behrmann y Rosa Barroso Bermejo, culminadas en su monografía de dos mil cinco.\n\nEl monumento tampoco escapó a la historia reciente: durante la Guerra Civil española fue reutilizado como parte de una fortificación, lo que le provocó daños estructurales. En dos mil ocho fue declarado Bien de Interés Cultural con categoría de Zona Arqueológica. Sin embargo, mientras algún portal turístico lo elogia como uno de los mejor conservados de Toledo, la ficha de la Real Academia de Toledo alerta claramente de su degradación por abandono, de la posible inestabilidad de sus ortostatos al haberse perdido parte de los rellenos tras las excavaciones y del grave riesgo de desaparición de sus grabados.\n\nPor último, recuerda que Azután no estaba solo: junto al dolmen de La Estrella, en la finca La Aldehuela, y los dólmenes de Navalcán y La Cumbre, formaba parte de una auténtica constelación megalítica en el occidente toledano.",
+    "sourceRefs": [
+      "Semantic Scholar (Bueno et al. 2005)",
+      "Real Academia de Toledo",
+      "Alcalibe",
+      "Wikipedia DE",
+      "Turismo CLM"
+    ]
+  },
+  {
+    "id": "p01",
+    "siteId": "pueblo-azutan",
+    "order": 1,
+    "title": "De «Torre del Sultán» a la carta-puebla de 1274",
+    "durationSeconds": 108,
+    "assetPath": "assets/audio/p01.mp3",
+    "coverImagePath": "assets/images/pueblo_azutan/azutan_pueblo.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-ElviraNeural",
+    "summary": "Origen andalusí del topónimo, Alfonso VII y el señorío monástico de San Clemente de Toledo.",
+    "transcript": "Si tras visitar el dolmen te acercas al casco urbano de Azután, descubrirás que la huella del pasado continúa en el propio nombre del pueblo. Azután procede del árabe Burŷ al-Sulṭān, que significa literalmente «la torre del Sultán». La primera vez que aparece escrito es en el año mil ciento treinta y cinco, bajo la forma medieval de Borge Azután.\n\nEse mismo año marca el arranque de la repoblación cristiana de la zona: el rey Alfonso séptimo donó la torre de Borge Azután y su señorío al mozárabe don Miguel Mídez. A mediados de siglo heredó el lugar su hija doña Rama, y tras su muerte, a finales del siglo doce, el territorio pasó a manos de una institución muy poderosa de la capital: el Monasterio de San Clemente de Toledo.\n\nDurante siglos, Azután fue pues una villa de señorío monástico femenino. El gran hito de su fundación oficial llegó en dos pasos: primero, el veintitrés de enero de mil doscientos sesenta, el rey Alfonso décimo el Sabio concedió a la abadesa de San Clemente, Leocadia Fernández, el privilegio de repoblar el enclave. Y fruto de aquella autorización, el siete de mayo de mil doscientos setenta y cuatro, doña Leocadia redactó la carta-puebla que daba nacimiento a la villa: «Otorgamos la heredad de Açotán a todos aquellos que quisieran poblar y vivir so nos y ser nuestros vasallos». Incluso el escribano municipal era nombrado directamente por la abadesa.\n\nSiglos después, en mil setecientos sesenta y uno, fue párroco aquí Juan Álvarez de Castro, posteriormente obispo de Coria y asesinado por las tropas francesas durante la guerra de la Independencia. Y en mil ochocientos cuarenta y seis, el Diccionario de Pascual Madoz describía un tranquilo pueblo de doscientos diecinueve habitantes y cincuenta casas bajas dedicado al trigo, la cebada, los garbanzos y las habas.",
+    "sourceRefs": [
+      "Wikipedia ES",
+      "Guía Repsol"
+    ]
+  },
+  {
+    "id": "p02",
+    "siteId": "pueblo-azutan",
+    "order": 2,
+    "title": "Paseo por Azután: iglesia, hitos y La Jara",
+    "durationSeconds": 98,
+    "assetPath": "assets/audio/p02.mp3",
+    "coverImagePath": "assets/images/pueblo_azutan/azutan_iglesia.webp",
+    "coverIsRecreation": false,
+    "voice": "es-ES-ElviraNeural",
+    "summary": "Santiago Apóstol, Pino Royo, el mojón del águila bicéfala, fiestas y gastronomía comarcal.",
+    "transcript": "A pesar de su tamaño actual —apenas doscientos sesenta a doscientos ochenta y seis vecinos según los últimos censos—, Azután invita a un paseo sosegado por la memoria rural de La Jara. Sus calles tranquilas conservan casas tradicionales de muros encalados y se abren hacia una vega fértil junto al río Tajo, rodeada de encinas, alcornoques y campos de cereal y olivos.\n\nEl edificio histórico principal es la iglesia parroquial de Santiago Apóstol. De origen medieval, combina restos y añadidos de distintas épocas y destaca por su característica espadaña de dos vanos para las campanas, habitualmente coronada por nidos de cigüeñas.\n\nA las afueras aparecen dos referencias curiosas que muestran cómo evolucionan incluso las descripciones locales. Por un lado, el mojón jurisdiccional con el águila bicéfala. Por otro, el llamado Pino Royo o Pino Rollo: mientras la Guía Repsol y Wikipedia lo describen como un monumento cilíndrico que simboliza la fundación del pueblo, el portal turístico de Castilla-La Mancha lo menciona como un árbol monumental emblemático del entorno.\n\nSi dispones de más tiempo en la comarca, muy cerca discurre la Vía Verde de la Jara y se abre el embalse formado en la desembocadura del río Uso.\n\nEl pulso comunitario del pueblo late especialmente durante sus fiestas patronales: el veintiocho de abril en honor al Cristo del Amparo y el dieciséis de julio por la Virgen del Carmen. Y como buena parada en La Jara, la visita encaja de maravilla con la gastronomía sencilla de la zona —migas, queso manchego artesanal, embutidos y guisos tradicionales— y con su vieja tradición ceramista.",
+    "sourceRefs": [
+      "Turismo CLM",
+      "Guía Repsol",
+      "Wikipedia ES"
+    ]
+  },
+  {
+    "id": "s01",
+    "siteId": "sevilleja-idolo",
+    "order": 1,
+    "title": "El grabado de El Barreiro al detalle",
+    "durationSeconds": 117,
+    "assetPath": "assets/audio/s01.mp3",
+    "coverImagePath": "assets/images/sevilleja/sevilleja_recreacion_idolo.webp",
+    "coverIsRecreation": true,
+    "voice": "es-ES-ElviraNeural",
+    "summary": "Soporte pizarroso, trazos finos con punzón lítico, morfología bitriangular y desconchados centrales.",
+    "transcript": "Terminamos este recorrido en el sur de la comarca de La Jara, en el término municipal de Sevilleja de la Jara, para conocer un hallazgo arqueológico diminuto pero extraordinario: el ídolo de arte rupestre esquemático del paraje de El Barreiro, publicado y estudiado por César Pacheco en la revista Alcalibe.\n\nSe localiza en la margen sur del valle del Riofrío, en una zona de afloramientos de pizarras verticales que tienden a exfoliarse en lajas. La pared donde se grabó mira hacia el oeste, junto a un pequeño arroyuelo tributario del Riofrío, en el fondo de la cuenca: un rincón íntimo y de visibilidad reducida, muy distinto de las grandes cumbres fortificadas.\n\nEl panel pizarroso es muy liso y está delimitado a la izquierda por una fisura natural de la roca; mide apenas cuarenta y cinco centímetros de alto por treinta de ancho. Y dentro de él aparece una sola figura aislada, de tamaño sorprendente: solo catorce centímetros de altura máxima por trece centímetros y medio en su parte superior, estrechándose hasta cuatro centímetros abajo.\n\nLa técnica empleada fue el rayado fino, probablemente ejecutado con un punzón de piedra, dejando surcos menores de un milímetro de grosor. Posteriormente se añadió un rayado diagonal por frotación que cubre la zona inferior del grabado.\n\n¿Qué representa? Se trata de un antropomorfo esquemático de perfil bitriangular: una forma superior próxima al triángulo que sugiere la cabeza y se cruza en el supuesto «cuello» con el resto del cuerpo, atravesado por varias líneas horizontales paralelas —tal vez brazos o rasgos esquemáticos— y flanqueado a la derecha por una gran línea curva que baja hasta la base.\n\nLlama la atención un último detalle: en el centro exacto del dibujo hay cuatro desconchados con pérdida de roca y de trazos. Al estar tan concentrados en el núcleo de la imagen, César Pacheco plantea que podrían responder no solo a la erosión natural, sino también a un gesto con connotación ritual.",
+    "sourceRefs": [
+      "Alcalibe (César Pacheco)"
+    ]
+  },
+  {
+    "id": "s02",
+    "siteId": "sevilleja-idolo",
+    "order": 2,
+    "title": "Un ídolo viajero entre Almería y Portugal",
+    "durationSeconds": 111,
+    "assetPath": "assets/audio/s02.mp3",
+    "coverImagePath": "assets/images/sevilleja/sevilleja_recreacion_idolo.webp",
+    "coverIsRecreation": true,
+    "voice": "es-ES-ElviraNeural",
+    "summary": "Paralelos peninsulares, sentido estacional y la constelación de arte rupestre de La Jara.",
+    "transcript": "A primera vista, un grabado de apenas catorce centímetros escondido junto a un arroyo puede parecer modesto frente a las murallas de Vascos o los gigantescos ortostatos de Azután. Sin embargo, su importancia arqueológica radica en las redes culturales que deja al descubierto.\n\nPor su cronología, se adscribe al horizonte del Neolítico Final y el Calcolítico, dentro del amplio ciclo del arte esquemático postpaleolítico. Lo fascinante es su forma bitriangular: es un motivo muy habitual en el arte mobiliario calcolítico —pequeños objetos transportables—, pero mucho menos frecuente grabado sobre un panel rupestre al aire libre.\n\nEl estudio de César Pacheco señala paralelos muy claros con dos grandes focos peninsulares: los ídolos bitriangulares almerienses y las placas votivas —o ídolos-placa— de la zona portuguesa, como la célebre placa de Lapa do Bugio en Sesimbra. Esa influencia habría llegado hasta el sur de Toledo viajando a través de Extremadura y la cuenca del Tajo.\n\nA apenas un kilómetro y medio al oeste se encuentra además la estación de grabados esquemáticos de Riofrío, que incluye dos figuras antropomorfas con parte superior cruciforme y triángulo inferior, probablemente algo más tardías, de la Edad del Bronce.\n\n¿Para qué servía el ídolo de El Barreiro? Su ejecución sencilla y su emplazamiento oculto junto a pastos, abrevaderos y un paso natural norte-sur sugieren una función estacional o pasajera: quizá un hito territorial o un lugar sagrado y protector visitado por pastores y comunidades ganaderas que recorrían estas sierras.\n\nY así se cierra el círculo de nuestro viaje por La Jara: el arte esquemático de El Barreiro, El Martinete, La Zarzuela y Riofrío pertenece al mismo mundo simbólico, ganadero y cuprífero que levantó los dólmenes de Azután y La Estrella milenios antes de que los andalusíes fortificaran la Ciudad de Vascos.",
+    "sourceRefs": [
+      "Alcalibe (César Pacheco)"
+    ]
+  }
+]

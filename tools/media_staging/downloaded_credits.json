@@ -1,0 +1,58 @@
+[
+  {
+    "assetPath": "assets/images/vascos/vascos_muralla.webp",
+    "kind": "realPhoto",
+    "title": "File:Ciudad de Vascos from the external wall.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Miguel_bru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Miguel bru (page does not exist)\">Miguel bru</a>",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciudad_de_Vascos_from_the_external_wall.jpg"
+  },
+  {
+    "assetPath": "assets/images/vascos/vascos_alcazaba.webp",
+    "kind": "realPhoto",
+    "title": "File:From the alcazaba.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Miguel_bru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Miguel bru (page does not exist)\">Miguel bru</a>",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_the_alcazaba.jpg"
+  },
+  {
+    "assetPath": "assets/images/vascos/vascos_puerta.webp",
+    "kind": "realPhoto",
+    "title": "File:Vascos (2003) 01.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:LBM1948\" title=\"User:LBM1948\">LBM1948</a>",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vascos_(2003)_01.jpg"
+  },
+  {
+    "assetPath": "assets/images/dolmen/dolmen_vista.webp",
+    "kind": "realPhoto",
+    "title": "File:Dolmen de Azután (51508534420).jpg",
+    "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/8146925@N08\">Ángel M. Felicísimo</a> from Mérida, España",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Azut%C3%A1n_(51508534420).jpg"
+  },
+  {
+    "assetPath": "assets/images/dolmen/dolmen_camara.webp",
+    "kind": "realPhoto",
+    "title": "File:Dolmen de Azután 04.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rodelar\" title=\"User:Rodelar\">Rodelar</a>",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Azut%C3%A1n_04.jpg"
+  },
+  {
+    "assetPath": "assets/images/pueblo_azutan/azutan_iglesia.webp",
+    "kind": "realPhoto",
+    "title": "File:Azután (2024) 02.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:LBM1948\" title=\"User:LBM1948\">LBM1948</a>",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azut%C3%A1n_(2024)_02.jpg"
+  },
+  {
+    "assetPath": "assets/images/pueblo_azutan/azutan_pueblo.webp",
+    "kind": "realPhoto",
+    "title": "File:Ayuntamiento de Azután 01.jpg",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rodelar\" title=\"User:Rodelar\">Rodelar</a>",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Azut%C3%A1n_01.jpg"
+  }
+]

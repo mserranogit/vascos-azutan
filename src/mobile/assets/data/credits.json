@@ -1,0 +1,116 @@
+{
+  "notebookSource": {
+    "name": "yacimientos-toledo (NotebookLM)",
+    "id": "5c72dcb8-d868-40c3-8427-524501602906",
+    "sourceCount": 20,
+    "highlights": [
+      "Izquierdo Benito, R. (2005). Una ciudad de la Marca Media: Vascos (Toledo). Arqueología y Territorio Medieval, 12(2).",
+      "Portal de Cultura de Castilla-La Mancha — Ficha Yacimiento de Ciudad de Vascos (PDF) y Catálogo Dolmen de Azután.",
+      "Real Academia de Bellas Artes y Ciencias Históricas de Toledo — Ficha 33. Dolmen de Azután (PDF).",
+      "Bueno-Ramírez, P., Barroso Bermejo, R., de Balbín Behrmann, R. (2005). El dolmen de Azután (Toledo). Áreas de habitación y áreas funerarias en la cuenca interior del Tajo.",
+      "Pacheco, C. — Un ídolo de arte rupestre esquemático del Calcolítico en Sevilleja de la Jara (Toledo). Revista Alcalibe (PDF).",
+      "FUNCI, Discover Islamic Art (Virtual Museum), Turismo Provincia de Toledo, Turismo CLM, Caminos Naturales, Guía Repsol, Diputación de Toledo, Don Porqué, Mi Viaje, Viajes por Castilla-La Mancha.",
+      "Wikipedia EN (Ciudad de Vascos), Wikipedia DE (Dolmen von Azután), Wikipedia ES (Azután)."
+    ]
+  },
+  "audio": {
+    "engine": "Microsoft Edge TTS (voces neuronales en español)",
+    "voices": ["es-ES-AlvaroNeural", "es-ES-ElviraNeural"],
+    "processing": "Normalización EBU R128 (-16 LUFS), mono, 24 kHz, MP3 64 kbps CBR mediante ffmpeg.",
+    "note": "Guiones redactados exclusivamente a partir de las fuentes del cuaderno yacimientos-toledo."
+  },
+  "maps": {
+    "tiles": "3 capas empaquetadas offline en MBTiles (z10–z16): Calles (© OpenStreetMap · © CARTO), Topográfico (© OpenStreetMap · OpenTopoMap CC-BY-SA) y Satélite (© Esri, Maxar, Earthstar Geographics).",
+    "routing": "Trazado por carretera generado con OSRM (© OpenStreetMap contributors); itinerario interior de Ciudad de Vascos puramente orientativo. Botón «Cómo llegar» abre Google Maps u otra app instalada."
+  },
+  "images": [
+    {
+      "assetPath": "assets/images/vascos/vascos_muralla.webp",
+      "kind": "realPhoto",
+      "title": "Ciudad de Vascos from the external wall",
+      "author": "Miguel bru",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciudad_de_Vascos_from_the_external_wall.jpg"
+    },
+    {
+      "assetPath": "assets/images/vascos/vascos_alcazaba.webp",
+      "kind": "realPhoto",
+      "title": "From the alcazaba",
+      "author": "Miguel bru",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:From_the_alcazaba.jpg"
+    },
+    {
+      "assetPath": "assets/images/vascos/vascos_puerta.webp",
+      "kind": "realPhoto",
+      "title": "Vascos (2003) 01",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vascos_(2003)_01.jpg"
+    },
+    {
+      "assetPath": "assets/images/vascos/vascos_recreacion_medina.webp",
+      "kind": "aiRecreation",
+      "title": "Recreación histórica de la madīna de Ciudad de Vascos (s. X)",
+      "author": "Ilustración generada con IA para esta guía",
+      "license": "Uso educativo / guía personal",
+      "sourceUrl": ""
+    },
+    {
+      "assetPath": "assets/images/vascos/vascos_recreacion_hammam.webp",
+      "kind": "aiRecreation",
+      "title": "Recreación histórica del interior del hammam de Vascos",
+      "author": "Ilustración generada con IA para esta guía",
+      "license": "Uso educativo / guía personal",
+      "sourceUrl": ""
+    },
+    {
+      "assetPath": "assets/images/dolmen/dolmen_vista.webp",
+      "kind": "realPhoto",
+      "title": "Dolmen de Azután (51508534420)",
+      "author": "Ángel M. Felicísimo",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Azut%C3%A1n_(51508534420).jpg"
+    },
+    {
+      "assetPath": "assets/images/dolmen/dolmen_camara.webp",
+      "kind": "realPhoto",
+      "title": "Dolmen de Azután 04",
+      "author": "Rodelar",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Azut%C3%A1n_04.jpg"
+    },
+    {
+      "assetPath": "assets/images/dolmen/dolmen_recreacion_construccion.webp",
+      "kind": "aiRecreation",
+      "title": "Recreación histórica de la construcción del Dolmen de Azután (V mil. a. C.)",
+      "author": "Ilustración generada con IA para esta guía",
+      "license": "Uso educativo / guía personal",
+      "sourceUrl": ""
+    },
+    {
+      "assetPath": "assets/images/pueblo_azutan/azutan_iglesia.webp",
+      "kind": "realPhoto",
+      "title": "Iglesia parroquial de Santiago Apóstol (Azután)",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azut%C3%A1n_(2024)_02.jpg"
+    },
+    {
+      "assetPath": "assets/images/pueblo_azutan/azutan_pueblo.webp",
+      "kind": "realPhoto",
+      "title": "Ayuntamiento de Azután 01",
+      "author": "Rodelar",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_de_Azut%C3%A1n_01.jpg"
+    },
+    {
+      "assetPath": "assets/images/sevilleja/sevilleja_recreacion_idolo.webp",
+      "kind": "aiRecreation",
+      "title": "Recreación visual orientativa del ídolo esquemático de El Barreiro",
+      "author": "Ilustración generada con IA a partir de la descripción de César Pacheco",
+      "license": "Uso educativo / guía personal",
+      "sourceUrl": ""
+    }
+  ]
+}

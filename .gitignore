@@ -1,0 +1,37 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Flutter / Dart build artifacts
+src/mobile/.dart_tool/
+src/mobile/.flutter-plugins
+src/mobile/.flutter-plugins-dependencies
+src/mobile/.packages
+src/mobile/build/
+src/mobile/coverage/
+src/mobile/android/.gradle/
+src/mobile/android/captures/
+src/mobile/android/local.properties
+src/mobile/android/app/debug/
+src/mobile/android/app/profile/
+src/mobile/android/app/release/
+
+# Signing / secrets
+*.jks
+*.keystore
+key.properties
+.env
+.env.*
+
+# Binarios / intermedios generados (reproducibles)
+tools/apk_share/*.apk
+tools/audio_pipeline/raw/

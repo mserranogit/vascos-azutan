@@ -1,0 +1,167 @@
+[
+  {
+    "id": "tl-01",
+    "yearSort": -100000,
+    "dateLabel": "Pleistoceno Medio",
+    "periodLabel": "Paleolítico",
+    "title": "Primeros indicios humanos en el Tajo y La Jariega",
+    "description": "En las terrazas cuaternarias del Tajo y el Gébalo aparecen indicios paleolíticos en parajes de Azután como La Jariega y Valdelacasa, además de conjuntos líticos como Puente Pino y Vaciatrojes.",
+    "siteId": "dolmen-azutan",
+    "relatedTrackId": "a01",
+    "sourceRef": "Alcalibe (César Pacheco)"
+  },
+  {
+    "id": "tl-02",
+    "yearSort": -5500,
+    "dateLabel": "VI milenio a. C.",
+    "periodLabel": "Neolítico Medio y Final",
+    "title": "Hábitat infratumular bajo el futuro dolmen",
+    "description": "Antes de levantar el monumento megalítico, comunidades agrícolas y ganaderas que cultivaban trigo ocuparon el emplazamiento con cabañas de materiales perecederos.",
+    "siteId": "dolmen-azutan",
+    "relatedTrackId": "a03",
+    "sourceRef": "Portal de Cultura CLM · Alcalibe"
+  },
+  {
+    "id": "tl-03",
+    "yearSort": -4500,
+    "dateLabel": "V milenio a. C.",
+    "periodLabel": "Neolítico",
+    "title": "Construcción del Dolmen de Azután",
+    "description": "Se levanta la cámara circular de 4–5 m con doble anillo de ortostatos de granito grabados, corredor orientado al este y un túmulo de ~18 m de cuarcita, pizarra y tierra.",
+    "siteId": "dolmen-azutan",
+    "relatedTrackId": "a02",
+    "sourceRef": "Real Academia de Toledo · Bueno et al. (2005)"
+  },
+  {
+    "id": "tl-04",
+    "yearSort": -3000,
+    "dateLabel": "IV–III milenio a. C.",
+    "periodLabel": "Calcolítico y Campaniforme",
+    "title": "Reutilización funeraria y cerámica campaniforme",
+    "description": "El Dolmen de Azután continúa recibiendo enterramientos colectivos durante más de un milenio, incorporando cerámica campaniforme marítima, ocre rojo y ajuares líticos y óseos.",
+    "siteId": "dolmen-azutan",
+    "relatedTrackId": "a05",
+    "sourceRef": "Bueno et al. (2005) · Portal de Cultura CLM"
+  },
+  {
+    "id": "tl-05",
+    "yearSort": -2600,
+    "dateLabel": "Neolítico Final – Calcolítico",
+    "periodLabel": "Calcolítico",
+    "title": "Ídolo rupestre bitriangular de El Barreiro",
+    "description": "En el valle del Riofrío (Sevilleja de la Jara) se graba con punzón lítico una figura antropomórfica esquemática emparentada con ídolos almerienses y placas votivas portuguesas.",
+    "siteId": "sevilleja-idolo",
+    "relatedTrackId": "s01",
+    "sourceRef": "Alcalibe (César Pacheco)"
+  },
+  {
+    "id": "tl-06",
+    "yearSort": 850,
+    "dateLabel": "Siglo IX",
+    "periodLabel": "Época emiral",
+    "title": "Posible origen defensivo de Vascos",
+    "description": "En la Marca Media de al-Ándalus, el escarpe del río Huso pudo acoger un primer enclave fortificado de control de pasos y vados del Tajo.",
+    "siteId": "vascos",
+    "relatedTrackId": "v02",
+    "sourceRef": "FUNCI · Turismo Provincia de Toledo"
+  },
+  {
+    "id": "tl-07",
+    "yearSort": 932,
+    "dateLabel": "930–950 d. C. (318–339 H.)",
+    "periodLabel": "Califato omeya",
+    "title": "Consolidación califal de la madīna de Vascos",
+    "description": "Bajo iniciativa omeya —quizá tras la campaña de Abderramán III del año 932 contra los bereberes nafza— se consolida la ciudad amurallada, la alcazaba, el zoco y los baños.",
+    "siteId": "vascos",
+    "relatedTrackId": "v01",
+    "sourceRef": "Discover Islamic Art · Wikipedia EN · Viajes CLM"
+  },
+  {
+    "id": "tl-08",
+    "yearSort": 1030,
+    "dateLabel": "Siglo XI",
+    "periodLabel": "Taifa de Toledo",
+    "title": "Refuerzo fronterizo y mezquita en la alcazaba",
+    "description": "Integrada en el límite occidental de la Taifa de Toledo (dinastía Dhulnunid), Vascos refuerza su guarnición frente a Badajoz y readapta el Área B de la alcazaba como mezquita.",
+    "siteId": "vascos",
+    "relatedTrackId": "v04",
+    "sourceRef": "Wikipedia EN · Ficha Cultura CLM"
+  },
+  {
+    "id": "tl-09",
+    "yearSort": 1085,
+    "dateLabel": "1085–1086",
+    "periodLabel": "Reconquista y abandono",
+    "title": "Toma de Toledo, Sagrajas y despoblación",
+    "description": "Tras la conquista de Toledo por Alfonso VI (atestiguada por monedas de León y Toledo en Vascos) y la derrota cristiana en Sagrajas (1086), la comarca queda como frontera despoblada y Vascos se abandona.",
+    "siteId": "vascos",
+    "relatedTrackId": "v09",
+    "sourceRef": "Discover Islamic Art · Viajes CLM · FUNCI"
+  },
+  {
+    "id": "tl-10",
+    "yearSort": 1135,
+    "dateLabel": "1135",
+    "periodLabel": "Repoblación medieval",
+    "title": "Donación de «Torre de Borge Azután»",
+    "description": "Alfonso VII dona la torre (del árabe Burŷ al-Sulṭān, «torre del Sultán») y su señorío al mozárabe Miguel Mídez; a finales del s. XII pasa al Monasterio de San Clemente de Toledo.",
+    "siteId": "pueblo-azutan",
+    "relatedTrackId": "p01",
+    "sourceRef": "Wikipedia ES (cita Jiménez de Gregorio, 1990)"
+  },
+  {
+    "id": "tl-11",
+    "yearSort": 1274,
+    "dateLabel": "7 de mayo de 1274",
+    "periodLabel": "Edad Media cristiana",
+    "title": "Carta-puebla de la abadesa Leocadia Fernández",
+    "description": "Tras el privilegio concedido por Alfonso X el Sabio en 1260, la abadesa de San Clemente funda oficialmente la villa de Azután bajo señorío monástico femenino.",
+    "siteId": "pueblo-azutan",
+    "relatedTrackId": "p01",
+    "sourceRef": "Wikipedia ES · Guía Repsol"
+  },
+  {
+    "id": "tl-12",
+    "yearSort": 1846,
+    "dateLabel": "1761 / 1846",
+    "periodLabel": "Edades Moderna y Contemporánea",
+    "title": "Juan Álvarez de Castro y el Diccionario de Madoz",
+    "description": "En 1761 es párroco Juan Álvarez de Castro (futuro obispo de Coria). En 1846 Madoz registra 219 habitantes, 50 casas bajas y agricultura cerealista en Azután.",
+    "siteId": "pueblo-azutan",
+    "relatedTrackId": "p02",
+    "sourceRef": "Wikipedia ES (Madoz, 1846)"
+  },
+  {
+    "id": "tl-13",
+    "yearSort": 1931,
+    "dateLabel": "1931–1939",
+    "periodLabel": "Siglo XX",
+    "title": "Protección de Vascos y daños en el Dolmen",
+    "description": "Ciudad de Vascos es declarada Monumento Histórico-Artístico el 4 de junio de 1931 (1932 según otra fuente). Durante la Guerra Civil el Dolmen de Azután se reutiliza como fortificación.",
+    "siteId": "vascos",
+    "relatedTrackId": "v09",
+    "sourceRef": "Gaceta de Madrid / Wikipedia · Real Academia de Toledo"
+  },
+  {
+    "id": "tl-14",
+    "yearSort": 1975,
+    "dateLabel": "1975–2016",
+    "periodLabel": "Arqueología moderna",
+    "title": "Campañas de excavación en Vascos y Azután",
+    "description": "En Vascos comienzan en 1975 las campañas de Ricardo Izquierdo Benito (UCLM/JCCM), continuadas hasta 2016 (SIG y fotogrametría). Entre 1980 y 2001 se excava el Dolmen de Azután (Bueno, Balbín y Barroso).",
+    "siteId": "vascos",
+    "relatedTrackId": "v09",
+    "sourceRef": "Ficha Cultura CLM · Real Academia de Toledo"
+  },
+  {
+    "id": "tl-15",
+    "yearSort": 2008,
+    "dateLabel": "12 de agosto de 2008",
+    "periodLabel": "Patrimonio actual",
+    "title": "El Dolmen de Azután, Bien de Interés Cultural",
+    "description": "Declarado BIC con categoría de Zona Arqueológica (DOCM 27/08/2008), aunque siguen pendientes los proyectos de restauración y adecuación para la visita.",
+    "siteId": "dolmen-azutan",
+    "relatedTrackId": "a05",
+    "sourceRef": "Portal de Cultura CLM · Real Academia de Toledo"
+  }
+]

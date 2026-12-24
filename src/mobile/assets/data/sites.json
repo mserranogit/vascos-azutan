@@ -1,0 +1,300 @@
+[
+  {
+    "id": "vascos",
+    "name": "Ciudad de Vascos",
+    "subtitle": "Madīna andalusí de la Marca Media",
+    "category": "primary",
+    "municipality": "Navalmoralejo (Toledo)",
+    "place": "Finca «Las Cucañas» · Paraje del río Huso",
+    "coordinates": {
+      "lat": 39.756,
+      "lng": -5.087,
+      "isApproximate": false,
+      "label": "39°45′22″N 5°05′13″W",
+      "utmLabel": "UTM ETRS89 Huso 30 · X: 321194, Y: 4402600"
+    },
+    "chronologyLabel": "Siglos IX–XII (consolidación ca. 930–950 d. C.)",
+    "bicStatus": "BIC · Monumento Histórico-Artístico (RI-55-0000051)",
+    "areaSummary": "8 ha intramuros · hasta 3.000 habitantes estimados · 55 ha delimitadas",
+    "visitInfo": {
+      "schedule": "Solo sábados por la mañana, del 16 de mayo al 31 de enero.",
+      "price": "Entrada libre y gratuita (sin reserva previa).",
+      "access": "Desde Navalmoralejo por TO-1197 / cruce CM-4100 y pista de tierra por la finca Fuentelapio hasta «Las Cucañas». No apto para autobuses.",
+      "contact": "Ayuntamiento de Navalmoralejo · 925 43 63 17",
+      "warning": "Finca privada con apertura restringida a sábados mañana (16 may – 31 ene). Acceso por pista irregular no transitable para autobuses. Respetar caminos marcados y no subir a los muros.",
+      "interpretationCenter": "Ubicado en las antiguas escuelas de Navalmoralejo; figura como cerrado temporalmente en Turismo Provincia de Toledo. Diputación de Toledo anunció un proyecto museístico de renovación (350.000 €)."
+    },
+    "conservationNote": "Muy buen estado de conservación general al encontrarse alejada de grandes núcleos urbanos. Excavaciones sistemáticas desde 1975 (UCLM / JCCM), dirigidas por Ricardo Izquierdo Benito.",
+    "discrepancies": [
+      "Fecha de declaración como Monumento Histórico-Artístico: 4 de junio de 1931 (Gaceta de Madrid / Wikipedia / CLM) frente a 1932 (Discover Islamic Art).",
+      "Distancia desde Navalmoralejo: 6,8 km (ficha oficial Cultura CLM) frente a 5 km (Viajes por Castilla-La Mancha).",
+      "Periodo citado: siglos IX–XII en la mayoría de fichas frente a síntesis de siglos X–XI (Caminos Naturales)."
+    ],
+    "summary": "Despoblado medieval excepcional que conserva casi íntegra la planta de una pequeña ciudad fortificada (madīna) de al-Ándalus. Sin menciones escritas directas con su nombre actual, las hipótesis la vinculan al distrito de Basak y a la ciudad bereber de Nafza, en el eje estratégico entre Córdoba y Toledo.",
+    "sections": [
+      {
+        "title": "Origen y el enigma de su nombre",
+        "body": "No se conservan referencias escritas contemporáneas a una ciudad llamada «Vascos». Un texto de Ibn Galib (siglo VI H. / XII d. C.) menciona que Talavera de la Reina tenía tres distritos, uno de ellos denominado Basak, donde se alzaba la ciudad de Nafza habitada por la tribu bereber homónima. Tras el abandono, el nombre urbano se olvidó y perduró el del territorio (Basak → Vascos).\n\nSe barajan tres hipótesis complementarias para su fundación: (1) control estratégico-defensivo de los pasos del río Huso y vados del Tajo; (2) control político omeya sobre bereberes nafza rebeldes (Abderramán III envió tropas en el año 932); y (3) enclave económico y metalúrgico entre Córdoba y Toledo."
+      },
+      {
+        "title": "Murallas, puertas y portillos",
+        "body": "Una muralla de trazado ligeramente ovalado abraza unas 8 hectáreas intramuros, construida con grandes mampuestos en la base y cal. En los tramos oeste y sur se identifican vestigios de 11 torreones de planta cuadrada (uno junto al portillo 5 alcanza cerca de 4 m de altura).\n\nSe conservan dos puertas principales: la Puerta Oeste (hacia el arrabal, el arroyo de la Mora y los baños, con una calle de 2 m y canal tallado en la roca) y la Puerta Sur (mejor conservada, con vano de 2,04 m, barbacana exterior en doble quiebro, cuerpo de guardia y adarve). Además se documentan 7 portillos (cinco completos), entre ellos el portillo 5, usado como aliviadero y basurero antes de ser tapiado."
+      },
+      {
+        "title": "La Alcazaba (qasaba) y las mezquitas",
+        "body": "En el extremo noroeste, sobre un cerro granítico protegido por un abrupto barranco sobre el río Huso, se levanta la alcazaba: sede del gobernador, su tropa y la recaudación fiscal. Se divide en cinco áreas (A–E), con 12 torres cuadrangulares en el recinto principal y canteras de granito próximas.\n\nVascos tuvo dos mezquitas: una en el Área B de la alcazaba (antigua barbacana readaptada quizá en época taifa, siglo XI) y un pequeño oratorio de barrio en la Vaguada (sala de oración de 6,40 × 2,80 m, con qibla y mihrab enmarcado por bloques de granito)."
+      },
+      {
+        "title": "La Vaguada, viviendas y arrabal artesanal",
+        "body": "La Vaguada es la mayor zona excavada (~4.200 m²), con un posible zoco en el cruce de calles y un complejo comercial-industrial con dos hornos. En el Área Centro sobresale una gran vivienda de 540 m² con patio central y horno tallado en la roca (sobre su patio se construyó después una era circular agrícola).\n\nLas casas presentaban zaguán para preservar la intimidad, patio central, zócalos de mampostería, alzados de tapial o adobe, teja curva, atarjeas, letrinas y decoración con almagra en Puerta Sur. Extramuros, al oeste del arroyo de la Mora, el arrabal concentraba las tenerías (4 estancias, pilón y pozos en roca) y los baños públicos (hammam) citados ya en las Relaciones de Felipe II, con vestuario, sala fría, templada con grafitis, caliente con hipocausto y leñera."
+      },
+      {
+        "title": "Hidráulica, metalurgia, cementerios y abandono",
+        "body": "El sistema hidráulico encauzaba manantiales para alimentar un embalse, un abrevadero, el baño y una red de alcantarillado. Se han documentado indicios metalúrgicos (molde de fundición de amuletos, hornos y mazos de minero/cantero), 21 tipos cerámicos, armamento, útiles textiles y fichas de juegos como mancala, alquerque y dados.\n\nExtramuros se extienden dos necrópolis (maqâbir): el Cementerio Sur (hasta 7 ha, «campo de los cirios grandes») y el Oeste, con fosas orientadas oeste-este mirando a La Meca, sin ajuar y algunas con cipos verticales de granito. Tras la toma de Toledo por Alfonso VI en 1085 (atestiguada por monedas de León y Toledo) y la derrota cristiana en Sagrajas (1086), el valle del Tajo volvió a ser frontera despoblada y Vascos fue abandonada definitivamente."
+      }
+    ],
+    "images": [
+      {
+        "id": "vascos-real-01",
+        "assetPath": "assets/images/vascos/vascos_muralla.webp",
+        "caption": "Vista general de las murallas y torreones de la Ciudad de Vascos.",
+        "kind": "realPhoto"
+      },
+      {
+        "id": "vascos-real-02",
+        "assetPath": "assets/images/vascos/vascos_alcazaba.webp",
+        "caption": "Recinto de la alcazaba (qasaba) sobre el escarpe del río Huso.",
+        "kind": "realPhoto"
+      },
+      {
+        "id": "vascos-real-03",
+        "assetPath": "assets/images/vascos/vascos_puerta.webp",
+        "caption": "Vestigios de acceso y arquitectura defensiva en granito.",
+        "kind": "realPhoto"
+      },
+      {
+        "id": "vascos-ai-01",
+        "assetPath": "assets/images/vascos/vascos_recreacion_medina.webp",
+        "caption": "Recreación histórica orientativa de la madīna de Vascos en el siglo X (periodo califal).",
+        "kind": "aiRecreation"
+      },
+      {
+        "id": "vascos-ai-02",
+        "assetPath": "assets/images/vascos/vascos_recreacion_hammam.webp",
+        "caption": "Recreación histórica orientativa del interior abovedado del hammam del arroyo de la Mora.",
+        "kind": "aiRecreation"
+      }
+    ],
+    "trackIds": ["v01", "v02", "v03", "v04", "v05", "v06", "v07", "v08", "v09"],
+    "sources": [
+      "Izquierdo Benito, R. (2005). Una ciudad de la Marca Media: Vascos (Toledo). Arqueología y Territorio Medieval, 12(2).",
+      "Portal de Cultura de Castilla-La Mancha — Ficha Yacimiento de Ciudad de Vascos (PDF).",
+      "Discover Islamic Art — Virtual Museum (Ciudad de Vascos).",
+      "FUNCI — Fundación de Cultura Islámica (Inventario Ciudad de Vascos).",
+      "Turismo Provincia de Toledo · Viajes por Castilla-La Mancha · Caminos Naturales · Mi Viaje.",
+      "Diputación de Toledo — Nota de prensa sobre nuevo Centro de Interpretación.",
+      "Wikipedia EN — Ciudad de Vascos."
+    ]
+  },
+  {
+    "id": "dolmen-azutan",
+    "name": "Dolmen de Azután",
+    "subtitle": "El megalito más antiguo de Castilla-La Mancha",
+    "category": "primary",
+    "municipality": "Azután (Toledo)",
+    "place": "Finca La Jariega · Junto a la carretera CM-4100",
+    "coordinates": {
+      "lat": 39.764945,
+      "lng": -5.136691,
+      "isApproximate": false,
+      "label": "39°45′53.8″N 5°08′12.1″W",
+      "utmLabel": "Referencia: margen izquierda del Tajo, La Jara"
+    },
+    "chronologyLabel": "VI–III milenio a. C. (Neolítico – Calcolítico)",
+    "bicStatus": "BIC · Zona Arqueológica (12/08/2008, DOCM 27/08/2008)",
+    "areaSummary": "Túmulo ~18 m · Cámara circular 4–5 m · Ortostatos >2–2,5 m",
+    "visitInfo": {
+      "schedule": "Espacio abierto al aire libre junto a la carretera CM-4100.",
+      "price": "Sin taquilla ni sistema de visita regulada.",
+      "access": "Situado pegado a la carretera CM-4100 en dirección sur desde el término de Azután (finca La Jariega).",
+      "contact": "Ayuntamiento de Azután · 925 436 434 (Turismo CLM) / 925 436 643 (Guía Repsol)",
+      "warning": "No está señalizado ni dispone de zona de aparcamiento acondicionada junto a la CM-4100. Extremar precaución al estacionar.",
+      "interpretationCenter": "Sin centro de interpretación propio; no se ejecutaron los proyectos de restauración y adecuación turística redactados tras 1980."
+    },
+    "conservationNote": "Propiedad principal: Junta de Comunidades de Castilla-La Mancha. La ficha patrimonial de la Real Academia de Toledo alerta de degradación por abandono, daños de la Guerra Civil (uso como fortificación), posible inestabilidad de ortostatos y riesgo de pérdida de los grabados esquemáticos.",
+    "discrepancies": [
+      "Estado de conservación: alerta de abandono y riesgo (Real Academia de Toledo) frente a «uno de los conjuntos megalíticos mejor conservados de Toledo» (web promocional de Turismo CLM).",
+      "Diámetro del túmulo: ~18 m (Real Academia, Alcalibe, Don Porqué) frente a >12 m (Wikipedia DE).",
+      "Dataciones C14: el cuaderno confirma fechas absolutas en V–III milenio cal BC / IV milenio, pero no incluye los códigos de muestra ni laboratorios de Azután (el PDF de Granada UGRA recoge muestras de otros yacimientos)."
+    ],
+    "summary": "Primera evidencia megalítica del interior de la Meseta Sur con dataciones radiocarbónicas (C14), lo que demostró que la cuenca interior del Tajo no fue una periferia tardía del megalitismo peninsular. Construido en el V milenio a. C. sobre un hábitat neolítico previo, sirvió como tumba colectiva durante más de un milenio.",
+    "sections": [
+      {
+        "title": "Importancia en la cuenca interior del Tajo",
+        "body": "El Dolmen de Azután revolucionó el estudio de la Prehistoria en el interior peninsular: sus dataciones demostraron conexiones tempranas con los focos megalíticos del norte, sur y oeste (Andalucía occidental, Extremadura y el ámbito atlántico).\n\nSe emplaza en una dehesa próxima al río Tajo y a los arroyos de Linares y la Anguilucha, vinculada al vado de Azután (posterior Cañada Real Leonesa Oriental, ruta trashumante entre Extremadura y Gredos) y a la presencia de minerales de cobre (malaquita y azurita) en la comarca."
+      },
+      {
+        "title": "Arquitectura megalítica piedra a piedra",
+        "body": "Consta de una cámara circular de entre 4 y 5 metros de diámetro (con restos de una posible cámara secundaria en el lado izquierdo), conectada a un corredor largo orientado hacia el este —la salida del sol— con un pequeño atrio y rampa de acceso.\n\nEstá construido con doble anillo de ortostatos verticales de granito local de más de 2 metros de altura (algunos superan los 2,5 m) y cubierta adintelada (o posiblemente de madera en la cámara). Todo queda arropado por un amplio túmulo de cuarcita, pizarra y tierra de unos 18 metros de diámetro. Guía Repsol describe 30 grandes piedras dispuestas en circunferencia."
+      },
+      {
+        "title": "Aldea infratumular y ritos funerarios",
+        "body": "Bajo el propio túmulo se excavó un nivel de habitación previo del VI milenio a. C. (posibles cabañas arrasadas de comunidades agrícolas y ganaderas que cultivaban trigo).\n\nEn el interior de la cámara se documentaron restos humanos de al menos seis individuos de distintas edades junto a fauna, lo que apunta a un sepulcro colectivo no restringido a una élite. Los ajuares incluyen abundante cerámica (con fase campaniforme marítima calcolítica), industria lítica tallada y pulimentada, herramientas de hueso, cuentas de collar y ocre rojo ritual."
+      },
+      {
+        "title": "Arte rupestre megalítico: grabados, pintura y menhir",
+        "body": "Los ortostatos de la cámara conservan una notable decoración: incisiones finas de bandas onduladas y en zigzag, grabados anchos geométricos y antropomorfos, cazoletas e incluso bajorrelieves, junto a restos de pintura y figuras exentas de carácter escultórico (menhir).\n\nEsta iconografía enlaza con el arte rupestre esquemático al aire libre de La Jara (El Martinete, La Zarzuela, Riofrío) y con corrientes del oeste y sureste peninsular."
+      },
+      {
+        "title": "Investigación, Guerra Civil y red megalítica",
+        "body": "Conocido por Jiménez (1950b y 1953), el dolmen fue excavado sistemáticamente entre 1980 y 2001 por Primitiva Bueno Ramírez, Rodrigo de Balbín Behrmann y Rosa Barroso Bermejo (monografía clave de 2005).\n\nDurante la Guerra Civil sufrió daños al ser reutilizado como parte de una fortificación. Comparte rasgos arquitectónicos e iconográficos con el dolmen de La Estrella (La Aldehuela), los dólmenes de Navalcán y La Cumbre, y megalitos circulares de Badajoz como Carmonita, Castillo y Cerro de la Barca."
+      }
+    ],
+    "images": [
+      {
+        "id": "dolmen-real-01",
+        "assetPath": "assets/images/dolmen/dolmen_vista.webp",
+        "caption": "Vista general de los ortostatos de granito de la cámara del Dolmen de Azután.",
+        "kind": "realPhoto"
+      },
+      {
+        "id": "dolmen-real-02",
+        "assetPath": "assets/images/dolmen/dolmen_camara.webp",
+        "caption": "Interior de la cámara megalítica y bloques verticales de granito local.",
+        "kind": "realPhoto"
+      },
+      {
+        "id": "dolmen-ai-01",
+        "assetPath": "assets/images/dolmen/dolmen_recreacion_construccion.webp",
+        "caption": "Recreación histórica orientativa del levantamiento del túmulo del Dolmen de Azután (V milenio a. C.).",
+        "kind": "aiRecreation"
+      }
+    ],
+    "trackIds": ["a01", "a02", "a03", "a04", "a05"],
+    "sources": [
+      "Real Academia de Bellas Artes y Ciencias Históricas de Toledo — Ficha 33. Dolmen de Azután (PDF).",
+      "Portal de Cultura de Castilla-La Mancha — Dolmen de Azután.",
+      "Bueno-Ramírez, P., Barroso Bermejo, R., de Balbín Behrmann, R. (2005). El dolmen de Azután (Toledo). Semantic Scholar.",
+      "Pacheco, C. — Un ídolo de arte rupestre esquemático del Calcolítico en Sevilleja de la Jara (Alcalibe, PDF).",
+      "Don Porqué — Dolmen de Azután: 7.000 años de megalitismo en Toledo.",
+      "Wikipedia DE — Dolmen von Azután · Guía Repsol · Turismo CLM."
+    ]
+  },
+  {
+    "id": "pueblo-azutan",
+    "name": "Pueblo de Azután",
+    "subtitle": "De Burŷ al-Sulṭān a la carta-puebla de 1274",
+    "category": "extra",
+    "municipality": "Azután (Toledo)",
+    "place": "Vega del río Tajo · Campana de Oropesa / La Jara",
+    "coordinates": {
+      "lat": 39.784167,
+      "lng": -5.126389,
+      "isApproximate": false,
+      "label": "39°47′03″N 5°07′35″O",
+      "utmLabel": "Altitud: 229 m · Superficie: 21,61 km²"
+    },
+    "chronologyLabel": "1135–actualidad (raíces paleolíticas, visigodas y andalusíes)",
+    "bicStatus": "Municipio patrimonial · 262–286 hab. (INE 2026/2025)",
+    "areaSummary": "21,61 km² · Vía Verde de la Jara y pantano del río Uso",
+    "visitInfo": {
+      "schedule": "Casco urbano de libre acceso todo el año.",
+      "price": "Gratuito.",
+      "access": "Al sureste de El Puente del Arzobispo, próximo al río Tajo y conectado con la ruta hacia el Dolmen (CM-4100) y Navalmoralejo.",
+      "contact": "Ayuntamiento · 925 436 434 · ayuntaazutan@yahoo.es (Guía Repsol indica 925 436 643)",
+      "warning": "No constan distancias modernas en kilómetros en el cuaderno (solo leguas históricas de Madoz, 1846). Comprobar servicios de restauración antes de desplazarse.",
+      "interpretationCenter": "Parada ideal para completar la visita al Dolmen de Azután."
+    },
+    "conservationNote": "Conserva arquitectura rural tradicional, muros encalados y el entorno sereno de dehesas y olivares junto al Tajo.",
+    "discrepancies": [
+      "Pino Royo / Pino Rollo: descrito como monumento cilíndrico fundacional (Guía Repsol / Wikipedia) y como árbol monumental emblemático (Turismo CLM).",
+      "Teléfono de información municipal: 925 436 434 (Turismo CLM) frente a 925 436 643 (Guía Repsol).",
+      "Población: 286 hab. (INE 2025) frente a 262 hab. (INE 2026)."
+    ],
+    "summary": "Pequeña localidad en la margen izquierda del Tajo cuyo nombre procede del árabe Burŷ al-Sulṭān («torre del Sultán»). Fundada como villa de señorío monástico femenino dependiente del Monasterio de San Clemente de Toledo mediante la carta-puebla de 1274.",
+    "sections": [
+      {
+        "title": "Repoblación medieval y donaciones eclesiásticas",
+        "body": "Documentado por primera vez en 1135 como Borge Azután, cuando Alfonso VII donó la torre y su señorío al mozárabe Miguel Mídez. Tras pasar por herencia a su hija doña Rama, a finales del siglo XII pasó a manos del Monasterio de San Clemente de Toledo.\n\nEl 23 de enero de 1260 Alfonso X el Sabio concedió privilegio de repoblación a la abadesa Leocadia Fernández, quien redactó el 7 de mayo de 1274 la carta-puebla fundacional: «Otorgamos la heredad de Açotán a todos aquellos que quisieran poblar y vivir so nos y ser nuestro vasallos...»."
+      },
+      {
+        "title": "Patrimonio local, fiestas y tradiciones",
+        "body": "Destacan la iglesia parroquial de Santiago Apóstol (origen medieval, espadaña con dos vanos para las campanas), el Pino Royo / Pino Rollo, el mojón con águila bicéfala a las afueras y el casco urbano de muros encalados.\n\nCelebra sus fiestas patronales el 28 de abril (Cristo del Amparo) y el 16 de julio (Virgen del Carmen). Su gastronomía incluye migas, queso manchego artesanal, embutidos y guisos de La Jara, junto a la tradición ceramista y la cercana Vía Verde de la Jara."
+      }
+    ],
+    "images": [
+      {
+        "id": "pueblo-real-01",
+        "assetPath": "assets/images/pueblo_azutan/azutan_iglesia.webp",
+        "caption": "Iglesia parroquial de Santiago Apóstol en Azután (Toledo).",
+        "kind": "realPhoto"
+      },
+      {
+        "id": "pueblo-real-02",
+        "assetPath": "assets/images/pueblo_azutan/azutan_pueblo.webp",
+        "caption": "Entorno urbano y paisaje de Azután en la comarca de La Jara.",
+        "kind": "realPhoto"
+      }
+    ],
+    "trackIds": ["p01", "p02"],
+    "sources": [
+      "Wikipedia ES — Azután (incluye citas a Jiménez de Gregorio, 1990 y Madoz, 1846).",
+      "Turismo de Castilla-La Mancha — Azután.",
+      "Guía Repsol — Azután (Toledo)."
+    ]
+  },
+  {
+    "id": "sevilleja-idolo",
+    "name": "Ídolo de Sevilleja de la Jara",
+    "subtitle": "Arte rupestre esquemático del Calcolítico",
+    "category": "extra",
+    "municipality": "Sevilleja de la Jara (Toledo)",
+    "place": "Valle del Riofrío · Paraje El Barreiro (ubicación aproximada)",
+    "coordinates": {
+      "lat": 39.5736,
+      "lng": -4.9644,
+      "isApproximate": true,
+      "label": "39°34′25″N 4°57′52″O (centro municipal — aprox.)",
+      "utmLabel": "Referencia: paraje El Barreiro, 1,5 km al E de Riofrío"
+    },
+    "chronologyLabel": "Neolítico Final – Calcolítico",
+    "bicStatus": "Hallazgo rupestre publicado en Alcalibe (sin ficha BIC en cuaderno)",
+    "areaSummary": "Panel pizarroso 45 × 30 cm · Figura grabada 14 × 13,5 cm",
+    "visitInfo": {
+      "schedule": "Entorno natural al aire libre (acceso no habilitado turísticamente).",
+      "price": "—",
+      "access": "El marcador en el mapa apunta al núcleo de Sevilleja de la Jara como referencia regional. El panel de El Barreiro se ubica en la margen sur del valle del Riofrío, 1,5 km al este de la estación rupestre de Riofrío.",
+      "contact": "—",
+      "warning": "Coordenadas exactas del grabado NO publicadas en el texto de Alcalibe. El marcador es orientativo para contextualizar la comarca de La Jara.",
+      "interpretationCenter": "Se incluye como contexto cultural y artístico vinculado al megalitismo de Azután."
+    },
+    "conservationNote": "Grabado muy fino (< 1 mm de surco) sobre pizarra vertical con tendencia a la foliación y cuatro desconchados centrales; extremadamente frágil.",
+    "discrepancies": [
+      "El topónimo del paraje aparece transcrito tanto como «El Barreiro» como «El Barriero» en el artículo original de Alcalibe.",
+      "El texto no publica fecha exacta del hallazgo ni coordenadas numéricas del panel."
+    ],
+    "summary": "Pequeño grabado antropomórfico esquemático estudiado por César Pacheco en el sur de La Jara. Su morfología bitriangular conecta la comarca toledana con los ídolos calcolíticos de Almería y las placas votivas portuguesas, complementando el paisaje simbólico de los dólmenes de Azután y La Estrella.",
+    "sections": [
+      {
+        "title": "Descripción iconográfica y técnica",
+        "body": "El grabado se sitúa aislado sobre una lisa pared de pizarra vertical orientada al oeste, junto a un arroyuelo tributario del Riofrío. El panel mide unos 45 × 30 cm y la figura alcanza 14 cm de alto por 13,5 cm de ancho superior (estrechándose a 4 cm abajo).\n\nSe ejecutó mediante rayado fino con probable punzón lítico (surcos < 1 mm) y un posterior rayado diagonal por frotación en la zona inferior. Dibuja dos triángulos (cabeza y tórax/cuerpo), líneas horizontales paralelas, una gran línea curva lateral y cuatro desconchados centrales que el autor sugiere podrían tener un sentido ritual."
+      },
+      {
+        "title": "Paralelos y red rupestre de La Jara",
+        "body": "Su perfil reproduce en roca motivos típicos del arte mobiliario calcolítico: ídolos bitriangulares almerienses y placas votivas portuguesas (como la placa de Lapa do Bugio en Sesimbra). A 1,5 km al oeste se halla la estación rupestre de Riofrío (con figuras cruciformes atribuidas al Bronce).\n\nSe integra en la constelación de arte esquemático al aire libre de La Jara (El Martinete, La Zarzuela, La Parrilla, La Cerca, Riofrío y La Etrera) y en un territorio ganadero y cuprífero conectado al vado de Azután y la Cañada Real Leonesa Oriental."
+      }
+    ],
+    "images": [
+      {
+        "id": "sevilleja-ai-01",
+        "assetPath": "assets/images/sevilleja/sevilleja_recreacion_idolo.webp",
+        "caption": "Recreación visual orientativa del grabado esquemático bitriangular de El Barreiro sobre pizarra (realizada a partir de la descripción de César Pacheco).",
+        "kind": "aiRecreation"
+      }
+    ],
+    "trackIds": ["s01", "s02"],
+    "sources": [
+      "Pacheco, C. — Un ídolo de arte rupestre esquemático del Calcolítico en Sevilleja de la Jara (Toledo). Revista Alcalibe (PDF)."
+    ]
+  }
+]

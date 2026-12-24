@@ -1,0 +1,24 @@
+prepara un plan de implementación para una app movil con flutter 
+quiero un documento detallado y bien estructurado en 
+documentos/planes/plan-impl-mobile.md
+toma como fuente de información el cuaderno yacimientos-toledo
+los ficheros de la app se deben generar en la carpeta src/mobile
+las funcionalidades que debe tener la app son:
+- diseño moderno y bonito premium 
+- incluye fotos de los sitios
+- debe incluir mapas, tanto de situación como rutas para ir a los dos sitios que queremos visitar
+- quiero que generes audios explicativos para oirlos in situ de los sitios que vamos a visitar
+- no generes audios muy largos, en su lugar puedes hacer varios mas cortos
+- con explicación de la historia, origen , etc. todo lo que pueda ser interesante para un amante de la arqueología.
+no des nada por supuesto
+preguntame todas las dudas que tengas
+si una cosa puede hacerse de varias formas diferentes dame opciones
+las preguntas que me hagas de una en una
+
+puedes sustituir los mapas po google maps para android en versión gratuita?
+
+añade un boton como llegar a los sitios y que se abra la app de google maps narivo que sí de las indicaciones para ir sin pagar
+
+crea un repo en github que se llame vascos-azutan y que sea privado
+en mi cuenta de mserranogit
+y sube el proyecto
