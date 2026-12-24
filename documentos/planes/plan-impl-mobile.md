@@ -3,7 +3,7 @@
 > **Ubicación del plan:** `documentos/planes/plan-impl-mobile.md`  
 > **Directorio de código de la app:** `src/mobile`  
 > **Fuente de verdad histórica y arqueológica:** Cuaderno NotebookLM `yacimientos-toledo` (`5c72dcb8-d868-40c3-8427-524501602906`, 20 fuentes)  
-> **Estado:** Plan detallado listo para revisión y ejecución por fases
+> **Estado:** Implementación completada (Fases 0–6 + mejoras extra: 3 capas MBTiles offline, botón «Cómo llegar» a Google Maps nativo, icono propio y GitHub Release `v1.0.0`)
 
 ---
 
@@ -474,3 +474,19 @@ src/mobile/
 - Modo oscuro manual/automático y soporte multi-idioma.
 - Integración de podcasts largos de NotebookLM Studio.
 - Recalcular rutas offline paso a paso (turn-by-turn) sin apps externas.
+
+---
+
+## 12. Estado Final de Ejecución
+
+| Fase | Estado | Resumen verificable |
+|---|---|---|
+| **Fase 0 — Entorno Windows** | ✅ Completada | Flutter `3.50.4` (`stable`), Dart `3.14.4`, Android SDK `37.0.0`, licencias aceptadas, `edge-tts` y `ffmpeg 8.1` |
+| **Fase 1 — Scaffolding y tema** | ✅ Completada | `src/mobile` solo Android, `Playfair Display` + `Plus Jakarta Sans` locales, tema «Piedra y Tierra», `GoRouter` + 4 pestañas |
+| **Fase 2 — Recursos offline** | ✅ Completada | `sites.json`, `tracks.json`, `timeline.json`, `credits.json`, 7 fotos CC/PD + 4 recreaciones IA (WebP), 18 MP3 (`35:16 min`, `-16 LUFS`), **3 MBTiles** (`Calles`, `Topográfico`, `Satélite`, `z10–z16`, `7,88 MB` total) y 2 rutas GeoJSON |
+| **Fase 3 — Pantallas editoriales** | ✅ Completada | `HomeScreen`, `SiteDetailScreen` (con discrepancias y copia de coords), `GalleryScreen` (zoom `1x–4x`), `MoreHeritageScreen` y `CreditsScreen` |
+| **Fase 4 — Reproductor avanzado** | ✅ Completada | `just_audio` + `audio_service` + `audio_session`, `AudioServiceActivity`, `MiniPlayer`, velocidad `0.75x–1.5x`, `±15 s`, auto-avance y transcripción `A-/A+` |
+| **Fase 5 — Mapas offline y GPS** | ✅ Completada | Selector de 3 capas (`Calles`, `Topográfico`, `Satélite`), rutas GeoJSON, GPS `geolocator`, *bottom sheets* y botón **«Cómo llegar»** gratuito a Google Maps nativo (`google.navigation:`) en toda la app |
+| **Fase 6 — Timeline, tests y APK** | ✅ Completada | `TimelineScreen` interactiva con filtros, `flutter analyze` (0 incidencias), `8/8` tests superados, icono propio «Piedra y Tierra», `README.md`, repo privado `mserranogit/vascos-azutan` y GitHub Release `v1.0.0` |
+
+**Nota sobre El Barreiro (Sevilleja de la Jara):** se verificó el texto completo del PDF de *Alcalibe* vía NotebookLM MCP y se confirmó que no incluye coordenadas numéricas ni referencias UTM; el marcador se mantiene con `isApproximate: true` apuntando al núcleo de Sevilleja de la Jara (`39.5736, -4.9644`) con aviso explícito.
