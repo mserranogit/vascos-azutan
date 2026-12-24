@@ -22,3 +22,10 @@ añade un boton como llegar a los sitios y que se abra la app de google maps nar
 crea un repo en github que se llame vascos-azutan y que sea privado
 en mi cuenta de mserranogit
 y sube el proyecto
+
+el link https://github.com/mserranogit/vascos-azutan/releases/tag/v1.0.0
+para descargar el apk , no funciona, revisa porfa
+
+quiero que me des un link para descargar el apk para un grupo de usuarios
+
+podemos usar MapBox de manera gratuita, creo que son mejores mapas

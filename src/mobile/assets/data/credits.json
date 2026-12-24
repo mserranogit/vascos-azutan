@@ -20,7 +20,7 @@
     "note": "Guiones redactados exclusivamente a partir de las fuentes del cuaderno yacimientos-toledo."
   },
   "maps": {
-    "tiles": "3 capas empaquetadas offline en MBTiles (z10–z16): Calles (© OpenStreetMap · © CARTO), Topográfico (© OpenStreetMap · OpenTopoMap CC-BY-SA) y Satélite (© Esri, Maxar, Earthstar Geographics).",
+    "tiles": "3 capas empaquetadas offline en MBTiles (z10–z16): Calles (Esri World Street Map: © Esri, HERE, Garmin, © OpenStreetMap), Topográfico (© OpenStreetMap · OpenTopoMap CC-BY-SA) y Satélite (© Esri, Maxar, Earthstar Geographics).",
     "routing": "Trazado por carretera generado con OSRM (© OpenStreetMap contributors); itinerario interior de Ciudad de Vascos puramente orientativo. Botón «Cómo llegar» abre Google Maps u otra app instalada."
   },
   "images": [
