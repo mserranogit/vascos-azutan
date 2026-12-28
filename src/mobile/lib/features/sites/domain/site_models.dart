@@ -107,6 +107,7 @@ final class Site {
     required this.name,
     required this.subtitle,
     required this.category,
+    this.routeOrder,
     required this.municipality,
     required this.place,
     required this.coordinates,
@@ -127,6 +128,7 @@ final class Site {
   final String name;
   final String subtitle;
   final String category; // primary | extra
+  final int? routeOrder; // 1..5 si forma parte de la ruta principal
   final String municipality;
   final String place;
   final SiteCoordinates coordinates;
@@ -156,6 +158,7 @@ final class Site {
       name: json['name'] as String,
       subtitle: json['subtitle'] as String? ?? '',
       category: json['category'] as String? ?? 'extra',
+      routeOrder: (json['routeOrder'] as num?)?.toInt(),
       municipality: json['municipality'] as String? ?? '',
       place: json['place'] as String? ?? '',
       coordinates: SiteCoordinates.fromJson(

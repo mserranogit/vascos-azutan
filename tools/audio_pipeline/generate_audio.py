@@ -1,7 +1,12 @@
-"""Genera los 18 audios explicativos en español con Edge TTS + normalización ffmpeg (-16 LUFS, mono)."""
+"""Genera los audios explicativos en español con Edge TTS + normalización ffmpeg (-16 LUFS, mono).
+Uso:
+  python generate_audio.py                  # regenera todas las pistas
+  python generate_audio.py --only p01 p02 b01 b02  # solo las indicadas (conservando el resto)
+"""
 import asyncio
 import json
 import subprocess
+import sys
 from pathlib import Path
 import edge_tts
 
@@ -89,9 +94,25 @@ async def main():
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     OUT_AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     meta = json.loads(META_PATH.read_text(encoding="utf-8"))
+
+    only_ids = None
+    if "--only" in sys.argv:
+        idx = sys.argv.index("--only")
+        only_ids = set(sys.argv[idx + 1 :])
+
+    existing = {}
+    if OUT_TRACKS_JSON.exists():
+        for t in json.loads(OUT_TRACKS_JSON.read_text(encoding="utf-8")):
+            existing[t["id"]] = t
+
     results = []
     for item in meta:
-        results.append(await synth_one(item))
+        tid = item["id"]
+        if only_ids is not None and tid not in only_ids and tid in existing:
+            results.append(existing[tid])
+        else:
+            results.append(await synth_one(item))
+
     OUT_TRACKS_JSON.write_text(
         json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8"
     )

@@ -11,19 +11,19 @@ enum MapLayerKind {
   streets(
     label: 'Calles',
     assetPath: AppConstants.mbtilesStreetsAssetPath,
-    localFileName: 'toledo_jara_streets_v2.mbtiles',
+    localFileName: 'toledo_jara_streets_v3.mbtiles',
     attribution: '© Esri, HERE, Garmin, © OpenStreetMap (offline)',
   ),
   topo(
     label: 'Topográfico',
     assetPath: AppConstants.mbtilesTopoAssetPath,
-    localFileName: 'toledo_jara_topo_v2.mbtiles',
+    localFileName: 'toledo_jara_topo_v3.mbtiles',
     attribution: '© OpenStreetMap · OpenTopoMap (offline)',
   ),
   satellite(
     label: 'Satélite',
     assetPath: AppConstants.mbtilesSatelliteAssetPath,
-    localFileName: 'toledo_jara_satellite_v2.mbtiles',
+    localFileName: 'toledo_jara_satellite_v3.mbtiles',
     attribution: '© Esri, Maxar, Earthstar (offline)',
   );
 

@@ -31,7 +31,7 @@ for t in tracks:
 for ev in timeline:
     if ev["siteId"] not in site_ids:
         errors.append(f"BAD TL SITE: {ev['siteId']}")
-    if ev["relatedTrackId"] not in track_ids:
+    if ev["relatedTrackId"] and ev["relatedTrackId"] not in track_ids:
         errors.append(f"BAD TL TRACK: {ev['relatedTrackId']}")
 
 for im in credits["images"]:

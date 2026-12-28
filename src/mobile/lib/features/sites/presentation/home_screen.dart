@@ -36,6 +36,10 @@ class HomeScreen extends ConsumerWidget {
                 sites.where((s) => s.isPrimary).toList(growable: false);
             final extraSites =
                 sites.where((s) => !s.isPrimary).toList(growable: false);
+            final routeSites = sites
+                .where((s) => s.routeOrder != null)
+                .toList()
+              ..sort((a, b) => a.routeOrder!.compareTo(b.routeOrder!));
             final totalSec =
                 tracks.fold<int>(0, (acc, t) => acc + t.durationSeconds);
             final totalMin = (totalSec / 60).round();
@@ -61,7 +65,7 @@ class HomeScreen extends ConsumerWidget {
                           ),
                           const SizedBox(height: AppConstants.spaceXs),
                           Text(
-                            'Ciudad de Vascos · Azután · La Jara',
+                            'Azután · Navalmoralejo · Vascos · Belvís de la Jara',
                             style: textTheme.bodyMedium,
                           ),
                         ],
@@ -79,6 +83,12 @@ class HomeScreen extends ConsumerWidget {
                   onTapAudio: () => context.go('/audio'),
                 ),
                 const SizedBox(height: AppConstants.space2xl),
+                _RouteItineraryCard(
+                  routeSites: routeSites,
+                  onTapMap: () => context.go('/map'),
+                  onTapSite: (id) => context.push('/site/$id'),
+                ),
+                const SizedBox(height: AppConstants.space2xl),
                 const SectionHeader(
                   title: 'Yacimientos principales',
                   subtitle: 'Dos visitas imprescindibles en el oeste de Toledo.',
@@ -93,67 +103,9 @@ class HomeScreen extends ConsumerWidget {
                   const SizedBox(height: AppConstants.spaceLg),
                 ],
                 const SizedBox(height: AppConstants.spaceSm),
-                Card(
-                  color: AppColors.brandOliveSoft,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(AppConstants.radiusCard),
-                    side: BorderSide(
-                      color: AppColors.brandOlive.withValues(alpha: 0.25),
-                    ),
-                  ),
-                  child: InkWell(
-                    borderRadius: BorderRadius.circular(AppConstants.radiusCard),
-                    onTap: () => context.go('/map'),
-                    child: Padding(
-                      padding: const EdgeInsets.all(AppConstants.spaceLg),
-                      child: Row(
-                        children: [
-                          Container(
-                            width: 48,
-                            height: 48,
-                            decoration: BoxDecoration(
-                              color: AppColors.brandOlive,
-                              borderRadius: BorderRadius.circular(12),
-                            ),
-                            child: const Icon(
-                              Icons.route_outlined,
-                              color: AppColors.inkOnBrand,
-                            ),
-                          ),
-                          const SizedBox(width: AppConstants.spaceMd),
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  'Ruta del día · 11,5 km offline',
-                                  style: textTheme.titleSmall?.copyWith(
-                                    color: AppColors.brandOlive,
-                                  ),
-                                ),
-                                const SizedBox(height: 2),
-                                Text(
-                                  'Azután → Dolmen → Ciudad de Vascos (mapa topográfico sin cobertura).',
-                                  style: textTheme.bodySmall?.copyWith(
-                                    color: AppColors.inkPrimary,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          ),
-                          const Icon(
-                            Icons.chevron_right,
-                            color: AppColors.brandOlive,
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                ),
-                const SizedBox(height: AppConstants.space2xl),
                 SectionHeader(
-                  title: 'Más patrimonio',
-                  subtitle: 'Contexto histórico y artístico de La Jara.',
+                  title: 'Paradas y más patrimonio',
+                  subtitle: 'Pueblos, centro de interpretación y arte de La Jara.',
                   trailing: TextButton(
                     onPressed: () => context.push('/heritage'),
                     child: const Text('Ver todo'),
@@ -178,6 +130,157 @@ class HomeScreen extends ConsumerWidget {
               ],
             );
           },
+        ),
+      ),
+    );
+  }
+}
+
+class _RouteItineraryCard extends StatelessWidget {
+  const _RouteItineraryCard({
+    required this.routeSites,
+    required this.onTapMap,
+    required this.onTapSite,
+  });
+
+  final List<Site> routeSites;
+  final VoidCallback onTapMap;
+  final ValueChanged<String> onTapSite;
+
+  static const _legLabels = [
+    'Inicio',
+    '+3,6 km',
+    '+6,6 km',
+    '+6,9 km',
+    '+19,6 km',
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Card(
+      color: AppColors.brandOliveSoft,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppConstants.radiusCard),
+        side: BorderSide(
+          color: AppColors.brandOlive.withValues(alpha: 0.25),
+        ),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(AppConstants.spaceLg),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            InkWell(
+              borderRadius: BorderRadius.circular(10),
+              onTap: onTapMap,
+              child: Row(
+                children: [
+                  Container(
+                    width: 44,
+                    height: 44,
+                    decoration: BoxDecoration(
+                      color: AppColors.brandOlive,
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: const Icon(
+                      Icons.route_outlined,
+                      color: AppColors.inkOnBrand,
+                    ),
+                  ),
+                  const SizedBox(width: AppConstants.spaceMd),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'Recorrido de la ruta · 36,7 km offline',
+                          style: textTheme.titleSmall?.copyWith(
+                            color: AppColors.brandOlive,
+                          ),
+                        ),
+                        Text(
+                          '5 paradas · Pulsa para ver el mapa completo',
+                          style: textTheme.bodySmall?.copyWith(
+                            color: AppColors.inkPrimary,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const Icon(
+                    Icons.map_outlined,
+                    color: AppColors.brandOlive,
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: AppConstants.spaceMd),
+            for (int i = 0; i < routeSites.length; i++) ...[
+              InkWell(
+                borderRadius: BorderRadius.circular(8),
+                onTap: () => onTapSite(routeSites[i].id),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 5, horizontal: 2),
+                  child: Row(
+                    children: [
+                      Container(
+                        width: 24,
+                        height: 24,
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: switch (routeSites[i].id) {
+                            'vascos' => AppColors.brandTerracotta,
+                            'dolmen-azutan' => AppColors.brandOlive,
+                            'pueblo-azutan' => const Color(0xFF2B6CB0),
+                            'centro-interpretacion' => const Color(0xFF6B46C1),
+                            'belvis-jara' => const Color(0xFF0F766E),
+                            _ => AppColors.brandGold,
+                          },
+                          shape: BoxShape.circle,
+                        ),
+                        child: Text(
+                          '${routeSites[i].routeOrder ?? i + 1}',
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 12,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: AppConstants.spaceSm),
+                      Expanded(
+                        child: Text(
+                          routeSites[i].id == 'centro-interpretacion'
+                              ? 'C.I. Vascos (Navalmoralejo)'
+                              : routeSites[i].name,
+                          style: textTheme.bodyMedium?.copyWith(
+                            color: AppColors.inkPrimary,
+                            fontWeight: FontWeight.w600,
+                          ),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                      if (i < _legLabels.length)
+                        Text(
+                          _legLabels[i],
+                          style: AppTypography.tabularNumber.copyWith(
+                            fontSize: 11,
+                            color: AppColors.inkSecondary,
+                          ),
+                        ),
+                      const Icon(
+                        Icons.chevron_right,
+                        size: 16,
+                        color: AppColors.inkSecondary,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ],
         ),
       ),
     );

@@ -15,8 +15,8 @@ void main() {
 
     expect(carRoutes, hasLength(1));
     expect(carRoutes.first.isWalk, isFalse);
-    expect(carRoutes.first.distanceKm, greaterThan(5));
-    expect(carRoutes.first.points.length, greaterThan(10));
+    expect(carRoutes.first.distanceKm, greaterThan(30));
+    expect(carRoutes.first.points.length, greaterThan(100));
 
     expect(walkRoutes, hasLength(1));
     expect(walkRoutes.first.isWalk, isTrue);

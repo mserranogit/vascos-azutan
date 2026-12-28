@@ -317,6 +317,7 @@ class _FullPlayerScreenState extends ConsumerState<FullPlayerScreen> {
         'vascos' => 'Ciudad de Vascos',
         'dolmen-azutan' => 'Dolmen de Azután',
         'pueblo-azutan' => 'Pueblo de Azután',
+        'belvis-jara' => 'Belvís de la Jara',
         'sevilleja-idolo' => 'Ídolo de Sevilleja',
         _ => 'Audioguía',
       };

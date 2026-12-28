@@ -12,10 +12,14 @@ void main() {
         .toList(growable: false);
 
     final sorted = filterAndSortTimeline(events, siteFilter: 'all');
-    expect(sorted.length, 15);
+    expect(sorted.length, 17);
     expect(sorted.first.yearSort, lessThan(sorted.last.yearSort));
     expect(sorted.first.dateLabel, 'Pleistoceno Medio');
     expect(sorted.last.dateLabel, '12 de agosto de 2008');
+
+    final belvisOnly = filterAndSortTimeline(events, siteFilter: 'belvis-jara');
+    expect(belvisOnly.length, 2);
+    expect(belvisOnly.every((e) => e.siteId == 'belvis-jara'), isTrue);
 
     final vascosOnly = filterAndSortTimeline(events, siteFilter: 'vascos');
     expect(vascosOnly, isNotEmpty);

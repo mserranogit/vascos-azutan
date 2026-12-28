@@ -22,9 +22,10 @@ class _AudioHubScreenState extends ConsumerState<AudioHubScreen> {
 
   static const _filters = [
     ('all', 'Todos'),
-    ('vascos', 'Vascos'),
-    ('dolmen-azutan', 'Dolmen'),
     ('pueblo-azutan', 'Azután'),
+    ('dolmen-azutan', 'Dolmen'),
+    ('vascos', 'Vascos'),
+    ('belvis-jara', 'Belvís'),
     ('sevilleja-idolo', 'Sevilleja'),
   ];
 
@@ -145,6 +146,8 @@ class _TrackListTile extends StatelessWidget {
     final accent = switch (track.siteId) {
       'vascos' => AppColors.brandTerracotta,
       'dolmen-azutan' => AppColors.brandOlive,
+      'pueblo-azutan' => const Color(0xFF2B6CB0),
+      'belvis-jara' => const Color(0xFF0F766E),
       _ => AppColors.brandGold,
     };
 

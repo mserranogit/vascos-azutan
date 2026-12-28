@@ -122,6 +122,11 @@ class SiteDetailScreen extends ConsumerWidget {
                       spacing: AppConstants.spaceSm,
                       runSpacing: AppConstants.spaceSm,
                       children: [
+                        if (site.routeOrder != null)
+                          _MetaChip(
+                            icon: Icons.route_outlined,
+                            label: 'Parada ${site.routeOrder} de 5 en la ruta',
+                          ),
                         _MetaChip(
                           icon: Icons.history_edu_outlined,
                           label: site.chronologyLabel,
@@ -177,44 +182,46 @@ class SiteDetailScreen extends ConsumerWidget {
                     ),
                     const SizedBox(height: AppConstants.spaceMd),
                     _VisitInfoCard(site: site),
-                    const SizedBox(height: AppConstants.space2xl),
-                    SectionHeader(
-                      title: 'Audioguías in situ',
-                      subtitle:
-                          '${tracks.length} píldoras cortas listas para oír sin cobertura.',
-                    ),
-                    const SizedBox(height: AppConstants.spaceMd),
-                    for (final track in tracks) ...[
-                      Card(
-                        child: ListTile(
-                          minVerticalPadding: 12,
-                          leading: CircleAvatar(
-                            backgroundColor: AppColors.brandTerracottaSoft,
-                            foregroundColor: AppColors.brandTerracotta,
-                            child: Text(
-                              '${track.order}',
-                              style: AppTypography.tabularNumber,
-                            ),
-                          ),
-                          title: Text(
-                            track.title,
-                            style: textTheme.titleSmall,
-                          ),
-                          subtitle: Text(
-                            '${track.formattedDuration} · ${track.summary}',
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: textTheme.bodySmall,
-                          ),
-                          trailing: const Icon(
-                            Icons.play_circle_fill_rounded,
-                            color: AppColors.brandTerracotta,
-                            size: 30,
-                          ),
-                          onTap: () => context.push('/player/${track.id}'),
-                        ),
+                    if (tracks.isNotEmpty) ...[
+                      const SizedBox(height: AppConstants.space2xl),
+                      SectionHeader(
+                        title: 'Audioguías in situ',
+                        subtitle:
+                            '${tracks.length} píldoras cortas listas para oír sin cobertura.',
                       ),
-                      const SizedBox(height: AppConstants.spaceSm),
+                      const SizedBox(height: AppConstants.spaceMd),
+                      for (final track in tracks) ...[
+                        Card(
+                          child: ListTile(
+                            minVerticalPadding: 12,
+                            leading: CircleAvatar(
+                              backgroundColor: AppColors.brandTerracottaSoft,
+                              foregroundColor: AppColors.brandTerracotta,
+                              child: Text(
+                                '${track.order}',
+                                style: AppTypography.tabularNumber,
+                              ),
+                            ),
+                            title: Text(
+                              track.title,
+                              style: textTheme.titleSmall,
+                            ),
+                            subtitle: Text(
+                              '${track.formattedDuration} · ${track.summary}',
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: textTheme.bodySmall,
+                            ),
+                            trailing: const Icon(
+                              Icons.play_circle_fill_rounded,
+                              color: AppColors.brandTerracotta,
+                              size: 30,
+                            ),
+                            onTap: () => context.push('/player/${track.id}'),
+                          ),
+                        ),
+                        const SizedBox(height: AppConstants.spaceSm),
+                      ],
                     ],
                     const SizedBox(height: AppConstants.space2xl),
                     SectionHeader(

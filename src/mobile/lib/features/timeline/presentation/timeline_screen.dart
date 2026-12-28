@@ -21,10 +21,11 @@ class _TimelineScreenState extends ConsumerState<TimelineScreen> {
 
   static const _filters = [
     ('all', 'Todos'),
-    ('dolmen-azutan', 'Dolmen'),
-    ('sevilleja-idolo', 'Sevilleja'),
-    ('vascos', 'Vascos'),
     ('pueblo-azutan', 'Azután'),
+    ('dolmen-azutan', 'Dolmen'),
+    ('vascos', 'Vascos'),
+    ('belvis-jara', 'Belvís'),
+    ('sevilleja-idolo', 'Sevilleja'),
   ];
 
   @override
@@ -110,7 +111,9 @@ class _TimelineRow extends StatelessWidget {
     final (siteLabel, accent) = switch (event.siteId) {
       'vascos' => ('Ciudad de Vascos', AppColors.brandTerracotta),
       'dolmen-azutan' => ('Dolmen de Azután', AppColors.brandOlive),
-      'pueblo-azutan' => ('Pueblo de Azután', AppColors.brandGold),
+      'pueblo-azutan' => ('Pueblo de Azután', const Color(0xFF2B6CB0)),
+      'centro-interpretacion' => ('Centro de Interpretación', const Color(0xFF6B46C1)),
+      'belvis-jara' => ('Belvís de la Jara', const Color(0xFF0F766E)),
       'sevilleja-idolo' => ('Sevilleja de la Jara', AppColors.brandGold),
       _ => ('La Jara', AppColors.brandGold),
     };

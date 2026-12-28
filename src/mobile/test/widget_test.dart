@@ -56,19 +56,21 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Piedras de Toledo'), findsOneWidget);
-    expect(find.text('Ciudad de Vascos'), findsOneWidget);
+    expect(find.text('Recorrido de la ruta · 36,7 km offline'), findsOneWidget);
+    expect(find.text('Ciudad de Vascos'), findsWidgets);
+    expect(find.text('Belvís de la Jara'), findsWidgets);
     expect(find.text('100 % offline'), findsOneWidget);
-    expect(find.text('Inicio'), findsOneWidget);
+    expect(find.text('Inicio'), findsWidgets);
     expect(find.text('Mapa'), findsOneWidget);
     expect(find.text('Audioguía'), findsOneWidget);
     expect(find.text('Historia'), findsOneWidget);
 
     await tester.scrollUntilVisible(
-      find.text('Dolmen de Azután'),
+      find.text('Yacimientos principales'),
       300,
       scrollable: find.byType(Scrollable).first,
     );
-    expect(find.text('Dolmen de Azután'), findsOneWidget);
+    expect(find.text('Dolmen de Azután'), findsWidgets);
   });
 
   testWidgets('SiteDetail opens with real content and badges', (tester) async {
@@ -80,10 +82,11 @@ void main() {
     await tester.pumpWidget(buildTestApp());
     await tester.pumpAndSettle();
 
-    await tester.tap(find.text('Ciudad de Vascos'));
+    await tester.tap(find.text('Ciudad de Vascos').first);
     await tester.pumpAndSettle();
 
     expect(find.text('Madīna andalusí de la Marca Media'), findsOneWidget);
+    expect(find.text('Parada 4 de 5 en la ruta'), findsOneWidget);
     expect(find.text('Foto real'), findsWidgets);
 
     await tester.scrollUntilVisible(
@@ -113,8 +116,25 @@ void main() {
     await tester.tap(find.text('Historia'));
     await tester.pumpAndSettle();
 
-    expect(find.text('15 hitos ordenados cronológicamente.'), findsOneWidget);
+    expect(find.text('17 hitos ordenados cronológicamente.'), findsOneWidget);
 
+    final chipScroll = find.byWidgetPredicate(
+      (w) => w is Scrollable && w.axisDirection == AxisDirection.right,
+    );
+    await tester.scrollUntilVisible(
+      find.text('Belvís'),
+      120,
+      scrollable: chipScroll,
+    );
+    await tester.tap(find.text('Belvís'));
+    await tester.pumpAndSettle();
+    expect(find.text('2 hitos ordenados cronológicamente.'), findsOneWidget);
+
+    await tester.scrollUntilVisible(
+      find.text('Sevilleja'),
+      120,
+      scrollable: chipScroll,
+    );
     await tester.tap(find.text('Sevilleja'));
     await tester.pumpAndSettle();
     expect(find.text('1 hito en el periodo seleccionado.'), findsOneWidget);

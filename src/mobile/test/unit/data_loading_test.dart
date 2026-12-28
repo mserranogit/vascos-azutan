@@ -15,10 +15,31 @@ void main() {
     final tracks = await container.read(tracksProvider.future);
     final credits = await container.read(creditsProvider.future);
 
-    expect(sites.length, 4);
+    expect(sites.length, 6);
     expect(sites.where((s) => s.isPrimary).length, 2);
-    expect(tracks.length, 18);
-    expect(credits.images.length, 11);
+    expect(sites.where((s) => s.routeOrder != null).length, 5);
+    expect(tracks.length, 20);
+    expect(credits.images.length, 16);
+
+    final belvis = sites.firstWhere((s) => s.id == 'belvis-jara');
+    expect(belvis.trackIds, ['b01', 'b02']);
+    final puebloAzutan = sites.firstWhere((s) => s.id == 'pueblo-azutan');
+    expect(puebloAzutan.trackIds, ['p01', 'p02']);
+
+    final routeIds = sites
+        .where((s) => s.routeOrder != null)
+        .toList()
+      ..sort((a, b) => a.routeOrder!.compareTo(b.routeOrder!));
+    expect(
+      routeIds.map((s) => s.id).toList(),
+      [
+        'pueblo-azutan',
+        'dolmen-azutan',
+        'centro-interpretacion',
+        'vascos',
+        'belvis-jara',
+      ],
+    );
 
     final sevilleja = sites.firstWhere((s) => s.id == 'sevilleja-idolo');
     expect(sevilleja.coordinates.isApproximate, isTrue);

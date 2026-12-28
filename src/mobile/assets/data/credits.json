@@ -21,7 +21,7 @@
   },
   "maps": {
     "tiles": "3 capas empaquetadas offline en MBTiles (z10–z16): Calles (Esri World Street Map: © Esri, HERE, Garmin, © OpenStreetMap), Topográfico (© OpenStreetMap · OpenTopoMap CC-BY-SA) y Satélite (© Esri, Maxar, Earthstar Geographics).",
-    "routing": "Trazado por carretera generado con OSRM (© OpenStreetMap contributors); itinerario interior de Ciudad de Vascos puramente orientativo. Botón «Cómo llegar» abre Google Maps u otra app instalada."
+    "routing": "Trazado por carretera de 5 paradas (Azután → Dolmen → C.I. Navalmoralejo → Vascos → Belvís de la Jara) generado con OSRM (© OpenStreetMap contributors); itinerario interior de Ciudad de Vascos puramente orientativo. Botón «Cómo llegar» abre Google Maps u otra app instalada."
   },
   "images": [
     {
@@ -111,6 +111,46 @@
       "author": "Ilustración generada con IA a partir de la descripción de César Pacheco",
       "license": "Uso educativo / guía personal",
       "sourceUrl": ""
+    },
+    {
+      "assetPath": "assets/images/belvis_jara/belvis_panoramica.webp",
+      "kind": "realPhoto",
+      "title": "Belvís de la Jara, Toledo",
+      "author": "Pablosievert",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belv%C3%ADs_de_la_Jara,_Toledo.jpg"
+    },
+    {
+      "assetPath": "assets/images/belvis_jara/belvis_plaza_iglesia.webp",
+      "kind": "realPhoto",
+      "title": "Belvís plaza",
+      "author": "Cuenqui",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belv%C3%ADs_plaza.JPG"
+    },
+    {
+      "assetPath": "assets/images/belvis_jara/belvis_embalse.webp",
+      "kind": "realPhoto",
+      "title": "Belvís de la Jara (2023) 06",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belv%C3%ADs_de_la_Jara_(2023)_06.jpg"
+    },
+    {
+      "assetPath": "assets/images/navalmoralejo/navalmoralejo_pueblo.webp",
+      "kind": "realPhoto",
+      "title": "Navalmoralejo (2024) 04",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navalmoralejo_(2024)_04.jpg"
+    },
+    {
+      "assetPath": "assets/images/navalmoralejo/navalmoralejo_iglesia.webp",
+      "kind": "realPhoto",
+      "title": "Navalmoralejo (2024) 01",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navalmoralejo_(2024)_01.jpg"
     }
   ]
 }

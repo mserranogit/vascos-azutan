@@ -121,6 +121,7 @@ class PiedrasAudioHandler extends BaseAudioHandler with SeekHandler {
         'vascos' => 'Ciudad de Vascos',
         'dolmen-azutan' => 'Dolmen de Azután',
         'pueblo-azutan' => 'Pueblo de Azután',
+        'belvis-jara' => 'Belvís de la Jara',
         'sevilleja-idolo' => 'Ídolo de Sevilleja',
         _ => 'Piedras de Toledo',
       };

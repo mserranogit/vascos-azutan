@@ -117,6 +117,7 @@ class MiniPlayer extends ConsumerWidget {
         'vascos' => 'Vascos',
         'dolmen-azutan' => 'Dolmen de Azután',
         'pueblo-azutan' => 'Azután',
+        'belvis-jara' => 'Belvís',
         'sevilleja-idolo' => 'Sevilleja',
         _ => '',
       };

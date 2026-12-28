@@ -37,17 +37,29 @@ class _OfflineMapScreenState extends ConsumerState<OfflineMapScreen> {
   bool _locating = false;
   LatLng? _userLocation;
 
+  static const double _minZoom = 10;
+  static const double _maxZoom = 16;
+
   static final _bounds = LatLngBounds(
     const LatLng(39.50, -5.26),
     const LatLng(39.88, -4.86),
   );
 
   static const _focusTargets = [
-    ('Región', LatLng(39.69, -5.06), 10.6),
-    ('Vascos', LatLng(39.756, -5.087), 15.2),
-    ('Dolmen + Azután', LatLng(39.774, -5.131), 13.8),
+    ('Ruta completa', LatLng(39.760, -5.048), 11.3),
+    ('1. Azután', LatLng(39.784167, -5.126389), 15.0),
+    ('2. Dolmen', LatLng(39.780606, -5.148400), 15.6),
+    ('3. C.I. Navalmoralejo', LatLng(39.738308, -5.144819), 15.6),
+    ('4. Vascos', LatLng(39.756, -5.087), 15.2),
+    ('5. Belvís', LatLng(39.759414, -4.949536), 14.5),
     ('Sevilleja', LatLng(39.5736, -4.9644), 12.6),
   ];
+
+  void _changeZoom(double delta) {
+    final camera = _mapController.camera;
+    final nextZoom = (camera.zoom + delta).clamp(_minZoom, _maxZoom);
+    _mapController.move(camera.center, nextZoom);
+  }
 
   @override
   void dispose() {
@@ -161,7 +173,33 @@ class _OfflineMapScreenState extends ConsumerState<OfflineMapScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          MediaKindBadge(kind: hero.kind),
+                          Wrap(
+                            spacing: 6,
+                            runSpacing: 4,
+                            crossAxisAlignment: WrapCrossAlignment.center,
+                            children: [
+                              MediaKindBadge(kind: hero.kind),
+                              if (site.routeOrder != null)
+                                Container(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 8,
+                                    vertical: 3,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    color: AppColors.brandOliveSoft,
+                                    borderRadius: BorderRadius.circular(999),
+                                  ),
+                                  child: Text(
+                                    'Parada ${site.routeOrder} de 5',
+                                    style: const TextStyle(
+                                      fontSize: 11,
+                                      fontWeight: FontWeight.w700,
+                                      color: AppColors.brandOlive,
+                                    ),
+                                  ),
+                                ),
+                            ],
+                          ),
                           const SizedBox(height: 4),
                           Text(site.name, style: textTheme.titleLarge),
                           Text(site.chronologyLabel, style: textTheme.bodySmall),
@@ -377,10 +415,10 @@ class _OfflineMapScreenState extends ConsumerState<OfflineMapScreen> {
               FlutterMap(
                 mapController: _mapController,
                 options: MapOptions(
-                  initialCenter: const LatLng(39.756, -5.105),
-                  initialZoom: 12.2,
-                  minZoom: 10,
-                  maxZoom: 16,
+                  initialCenter: const LatLng(39.760, -5.048),
+                  initialZoom: 11.3,
+                  minZoom: _minZoom,
+                  maxZoom: _maxZoom,
                   backgroundColor: const Color(0xFFEDE6D8),
                   cameraConstraint: CameraConstraint.contain(bounds: _bounds),
                 ),
@@ -388,8 +426,8 @@ class _OfflineMapScreenState extends ConsumerState<OfflineMapScreen> {
                   TileLayer(
                     key: ValueKey(_activeLayer),
                     tileProvider: tileProvider,
-                    minZoom: 10,
-                    maxZoom: 16,
+                    minZoom: _minZoom,
+                    maxZoom: _maxZoom,
                     maxNativeZoom: 16,
                   ),
                   if (polylines.isNotEmpty) PolylineLayer(polylines: polylines),
@@ -535,19 +573,61 @@ class _OfflineMapScreenState extends ConsumerState<OfflineMapScreen> {
               Positioned(
                 right: 12,
                 bottom: hasMiniPlayer ? 92 : 16,
-                child: FloatingActionButton(
-                  heroTag: 'gps-fab',
-                  backgroundColor: AppColors.surfaceCard,
-                  foregroundColor: AppColors.brandOlive,
-                  tooltip: 'Centrar en mi ubicación GPS',
-                  onPressed: _centerOnUser,
-                  child: _locating
-                      ? const SizedBox(
-                          width: 22,
-                          height: 22,
-                          child: CircularProgressIndicator(strokeWidth: 2.2),
-                        )
-                      : const Icon(Icons.my_location_rounded),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Material(
+                      color: AppColors.surfaceCard,
+                      elevation: 3,
+                      borderRadius: BorderRadius.circular(14),
+                      clipBehavior: Clip.antiAlias,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          IconButton(
+                            tooltip: 'Aumentar zoom',
+                            constraints: const BoxConstraints(
+                              minWidth: AppConstants.minTouchTarget,
+                              minHeight: AppConstants.minTouchTarget,
+                            ),
+                            color: AppColors.inkPrimary,
+                            icon: const Icon(Icons.add_rounded),
+                            onPressed: () => _changeZoom(1.0),
+                          ),
+                          const Divider(
+                            height: 1,
+                            thickness: 1,
+                            color: AppColors.surfaceStroke,
+                          ),
+                          IconButton(
+                            tooltip: 'Disminuir zoom',
+                            constraints: const BoxConstraints(
+                              minWidth: AppConstants.minTouchTarget,
+                              minHeight: AppConstants.minTouchTarget,
+                            ),
+                            color: AppColors.inkPrimary,
+                            icon: const Icon(Icons.remove_rounded),
+                            onPressed: () => _changeZoom(-1.0),
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(height: 10),
+                    FloatingActionButton(
+                      heroTag: 'gps-fab',
+                      backgroundColor: AppColors.surfaceCard,
+                      foregroundColor: AppColors.brandOlive,
+                      tooltip: 'Centrar en mi ubicación GPS',
+                      onPressed: _centerOnUser,
+                      child: _locating
+                          ? const SizedBox(
+                              width: 22,
+                              height: 22,
+                              child: CircularProgressIndicator(strokeWidth: 2.2),
+                            )
+                          : const Icon(Icons.my_location_rounded),
+                    ),
+                  ],
                 ),
               ),
             ],
@@ -572,21 +652,22 @@ class _SitePin extends StatelessWidget {
     final color = switch (site.id) {
       'vascos' => AppColors.brandTerracotta,
       'dolmen-azutan' => AppColors.brandOlive,
+      'pueblo-azutan' => const Color(0xFF2B6CB0),
+      'centro-interpretacion' => const Color(0xFF6B46C1),
+      'belvis-jara' => const Color(0xFF0F766E),
       _ => AppColors.brandGold,
     };
-    final icon = switch (site.id) {
-      'vascos' => Icons.fort_rounded,
-      'dolmen-azutan' => Icons.account_balance_rounded,
-      'pueblo-azutan' => Icons.location_city_rounded,
-      _ => Icons.draw_rounded,
-    };
+    final order = site.routeOrder;
+    final label = order != null
+        ? 'Parada $order: ${site.name}'
+        : (site.coordinates.isApproximate
+            ? '${site.name} (ubicación aproximada)'
+            : site.name);
 
     return GestureDetector(
       onTap: onTap,
       child: Semantics(
-        label: site.coordinates.isApproximate
-            ? '${site.name} (ubicación aproximada)'
-            : site.name,
+        label: label,
         button: true,
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -594,6 +675,7 @@ class _SitePin extends StatelessWidget {
             Container(
               width: 38,
               height: 38,
+              alignment: Alignment.center,
               decoration: BoxDecoration(
                 color: color,
                 shape: BoxShape.circle,
@@ -602,7 +684,16 @@ class _SitePin extends StatelessWidget {
                   BoxShadow(color: Colors.black26, blurRadius: 5, offset: Offset(0, 2)),
                 ],
               ),
-              child: Icon(icon, size: 19, color: Colors.white),
+              child: order != null
+                  ? Text(
+                      '$order',
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 16,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    )
+                  : const Icon(Icons.draw_rounded, size: 19, color: Colors.white),
             ),
             Container(
               width: 3,

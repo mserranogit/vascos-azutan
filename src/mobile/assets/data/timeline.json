@@ -122,6 +122,28 @@
   },
   {
     "id": "tl-12",
+    "yearSort": 1350,
+    "dateLabel": "Ca. 1350 (siglo XIV)",
+    "periodLabel": "Edad Media cristiana",
+    "title": "Fundación de Belvís de la Jara por vecinos de Talavera",
+    "description": "Pobladores talaveranos encabezados por Juan Larduda levantan las primeras casas del actual núcleo de Belvís en el Monte de Castellanos, tras siglos de poblamiento previo (La Golilleja, Castellum Ciseli y castillo de Canturias). Después pasará al señorío de los Arzobispos de Toledo.",
+    "siteId": "belvis-jara",
+    "relatedTrackId": "b01",
+    "sourceRef": "Diputación de Toledo · Wikipedia ES"
+  },
+  {
+    "id": "tl-13",
+    "yearSort": 1550,
+    "dateLabel": "Siglo XVI",
+    "periodLabel": "Edad Moderna",
+    "title": "Iglesia de San Andrés Apóstol en Belvís de la Jara",
+    "description": "Se construye el templo parroquial de San Andrés Apóstol, presidido por su característica torre mudéjar (reformada en piedra y ladrillo a finales del siglo XIX).",
+    "siteId": "belvis-jara",
+    "relatedTrackId": "b02",
+    "sourceRef": "Diputación de Toledo · Turismo Provincia de Toledo"
+  },
+  {
+    "id": "tl-14",
     "yearSort": 1846,
     "dateLabel": "1761 / 1846",
     "periodLabel": "Edades Moderna y Contemporánea",
@@ -132,7 +154,7 @@
     "sourceRef": "Wikipedia ES (Madoz, 1846)"
   },
   {
-    "id": "tl-13",
+    "id": "tl-15",
     "yearSort": 1931,
     "dateLabel": "1931–1939",
     "periodLabel": "Siglo XX",
@@ -143,7 +165,7 @@
     "sourceRef": "Gaceta de Madrid / Wikipedia · Real Academia de Toledo"
   },
   {
-    "id": "tl-14",
+    "id": "tl-16",
     "yearSort": 1975,
     "dateLabel": "1975–2016",
     "periodLabel": "Arqueología moderna",
@@ -154,7 +176,7 @@
     "sourceRef": "Ficha Cultura CLM · Real Academia de Toledo"
   },
   {
-    "id": "tl-15",
+    "id": "tl-17",
     "yearSort": 2008,
     "dateLabel": "12 de agosto de 2008",
     "periodLabel": "Patrimonio actual",
